@@ -336,11 +336,7 @@ def main() -> None:
     brands = "\n".join(
         f'        <span data-lang="{c}">{T[c]["brand"]}</span>' for c in CODES
     )
-    footer_by = "\n".join(
-        f'        <span data-lang="{c}">{T[c]["footer_by"]}</span>' for c in CODES
-    )
-
-    about = "\n".join(block(c, T[c]) for c in CODES)
+    about ="\n".join(block(c, T[c]) for c in CODES)
     # fix about section - block() wrongly used about fields only — rewrite
     about = "\n".join(
         f"""    <div data-lang="{c}" lang="{c}">
@@ -776,9 +772,6 @@ footer a {{ color: #bfdbfe; }}
 
 <footer>
     <p>The Dabom Project</p>
-    <p>
-{footer_by}
-    </p>
     <p><a href="mailto:support@dabom.org">support@dabom.org</a></p>
     <p>© 2026 Dabom.org</p>
 </footer>
