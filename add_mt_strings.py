@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-ROOT = Path(r"d:\dev\dabom-org")
+ROOT = Path(__file__).resolve().parent  # 스크립트가 있는 폴더 기준(고정 경로에 쓰지 않음)
 
 # Extra target languages for machine translation (beyond the site's 9).
 # value = Google Translate `tl` code; label = English name for stable SR sorting,
