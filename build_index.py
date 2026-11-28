@@ -330,9 +330,6 @@ def main() -> None:
     taglines = "\n".join(
         f'    <p class="tagline" data-lang="{c}">{T[c]["tagline"]}</p>' for c in CODES
     )
-    bylines = "\n".join(
-        f'        <span data-lang="{c}">{T[c]["byline"]}</span>' for c in CODES
-    )
     brands = "\n".join(
         f'        <span data-lang="{c}">{T[c]["brand"]}</span>' for c in CODES
     )
@@ -717,7 +714,6 @@ footer a {{ color: #bfdbfe; }}
     <h1>Dabom</h1>
 {taglines}
     <p class="project-identity">
-{bylines}
         <a href="https://dabom.org/">dabom.org</a>
     </p>
 </header>
