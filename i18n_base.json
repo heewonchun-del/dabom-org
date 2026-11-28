@@ -17,18 +17,21 @@
     "footer_by": "Created by Cheongrak",
     "about_h2": "About this site",
     "about_lead": "Dabom.org is the home of <strong>The Dabom Project</strong>. Our aim is to help blind and low-vision people everywhere benefit from computers and AI.",
-    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.1.6 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.1.6 (learning and research), <strong>Sonada</strong> 1.5.0 (keyboard music and score entry), <strong>Vidiana</strong> 1.2.0 (keyboard video editing), and <strong>Danol</strong> 1.3.3 (accessible games).",
+    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.1.6 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.1.6 (learning and research), <strong>Sonada</strong> 1.5.0 (keyboard music and score entry), <strong>Vidiana</strong> 1.2.0 (keyboard video editing), and <strong>Danol</strong> 1.3.5 (accessible games).",
     "about_p2": "This page is available in nine languages. Use the language list at the top. Your choice is remembered on this computer. If your computer language is not one of the nine, the page opens in English so you can pick a language.",
     "danol_h2": "Danol",
     "danol_intro": "Danol is for people who use a screen reader, or who prefer to play by sound and keyboard. Menus, moves, and results are spoken. Sound effects mark important moments. There is no place that needs a mouse. From any game, Esc returns you to the game list.",
-    "games_h3": "Sixteen games",
+    "games_h3": "Nineteen games",
     "games_lead": "The list is arranged in five groups, as in the program.",
     "g1": "Reasoning and exploration",
     "g1_items": [
       "Code Deduction. Guess a hidden number by number baseball, or by cracking a four-digit code.",
       "Fleet Battle. Find and sink four ships hidden on an 8 by 8 sea.",
       "Sudoku. Fill a 9 by 9 grid so that no digit repeats in a row, column, or box.",
-      "Sound Quiz. Listen to a short clip and guess what the sound is."
+      "Sound Quiz. Listen to a short clip and guess what the sound is.",
+      "Hangman. Choose a topic, then guess one letter at a time or the whole word.",
+      "Word Scramble. See the letters of a word out of order and restore the word.",
+      "Definition Quiz. Read a clue and type the word it describes."
     ],
     "g2": "Traditional and board",
     "g2_items": [
@@ -54,7 +57,7 @@
       "AI World Travel. Name a place, hear what to visit, and plan a trip and a budget with the AI.",
       "AI Character Journey. Spend time in conversation with a fictional person, a public-domain literary figure, or a character in a historical setting."
     ],
-    "ai_note": "The four AI games need a connection to Claude, GPT, Gemini, or Ollama. The other twelve games work without an API key.",
+    "ai_note": "The four AI games need a connection to Claude, GPT, Gemini, or Ollama. The other fifteen games work without an API key.",
     "lang_h3": "Languages",
     "lang_p": "Danol supports 9 languages: Korean, English, German, French, Spanish, Russian, Chinese, Japanese, and Arabic.",
     "how_h3": "How you use it",
@@ -144,21 +147,21 @@
       "Enough free disk space for the installer and optional Ollama."
     ],
     "dl_dabom_warn": "Windows may show a security warning the first time you run a new installer. These files are the official Dabom packages published on dabom.org.",
-    "dl_danol_h3": "Danol 1.3.3 for Windows",
+    "dl_danol_h3": "Danol 1.3.5 for Windows",
     "dl_danol_lead": "This zip is the official full package for Danol. It contains <code>danol_setup_full.exe</code> and <code>OllamaSetup.exe</code>. Extract both into the same folder, then run <code>danol_setup_full.exe</code>.",
-    "dl_danol_btn": "Download Danol 1.3.3 for Windows, danol_setup_full.zip, about 1.34 GB",
+    "dl_danol_btn": "Download Danol 1.3.5 for Windows, danol_setup_full.zip, about 1.61 GB",
     "dl_danol_file_h3": "Danol file details",
     "dl_danol_file_items": [
       "File name: danol_setup_full.zip",
       "Contents: danol_setup_full.exe and OllamaSetup.exe",
-      "Version: 1.3.3",
-      "Size: 1.34 GB (1,437,212,062 bytes)",
-      "Date: 24 September 2026"
+      "Version: 1.3.5",
+      "Size: 1.61 GB (1,614,687,598 bytes)",
+      "Date: 28 November 2026"
     ],
     "dl_danol_need_h3": "What you need for Danol",
     "dl_danol_need_items": [
       "Windows 10 or later, 64-bit",
-      "About 1.4 GB free space to download, plus space for Danol and (if chosen) Ollama.",
+      "About 1.7 GB free space to download, plus space for Danol and (if chosen) Ollama.",
       "Extract the zip so both setup files stay in the same folder, then run danol_setup_full.exe.",
       "No administrator account is required for Danol. The installer places Danol in your own user folder.",
       "Cloud API keys are optional. Local AI games can use Ollama from this package."
@@ -324,18 +327,21 @@
     "footer_by": "청락 제작",
     "about_h2": "이 사이트 소개",
     "about_lead": "Dabom.org는 <strong>The Dabom Project</strong>의 홈입니다. 시각장애인이 컴퓨터와 AI의 도움을 받아 일상과 정보에 다가가도록 하는 것이 목적입니다.",
-    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.1.6 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.1.6, 키보드 작곡·녹음 <strong>소나다</strong> 1.5.0, 키보드 영상 편집 <strong>비디아나</strong> 1.2.0, 접근성 게임 모음 <strong>다놀</strong> 1.3.3도 받을 수 있습니다.",
+    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.1.6 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.1.6, 키보드 작곡·녹음 <strong>소나다</strong> 1.5.0, 키보드 영상 편집 <strong>비디아나</strong> 1.2.0, 접근성 게임 모음 <strong>다놀</strong> 1.3.5도 받을 수 있습니다.",
     "about_p2": "이 페이지는 아홉 개 언어로 되어 있습니다. 위쪽 언어 목록을 쓰십시오. 선택한 언어는 이 컴퓨터에 기억됩니다. 컴퓨터 언어가 아홉 개에 없으면 영어로 연 뒤, 언어를 고를 수 있습니다.",
     "danol_h2": "다놀",
     "danol_intro": "다놀은 화면 낭독기를 쓰거나, 소리와 키보드로 놀고 싶은 사람을 위한 프로그램입니다. 메뉴, 수, 결과를 읽어 줍니다. 중요한 순간에는 효과음이 납니다. 마우스가 필요한 곳은 없습니다. 어느 게임에서든 Esc를 누르면 게임 목록으로 돌아옵니다.",
-    "games_h3": "16가지 게임",
+    "games_h3": "19가지 게임",
     "games_lead": "프로그램 안의 목록과 같이, 다섯 묶음으로 나뉩니다.",
     "g1": "추론·탐색",
     "g1_items": [
       "코드 추론. 숫자 야구 또는 암호 맞히기로 숨은 숫자를 추리합니다.",
       "함대 격침. 8칸 곱하기 8칸 바다에 숨은 배 네 척을 찾아 가라앉힙니다.",
       "스도쿠. 9칸 곱하기 9칸에 숫자를 채워, 가로·세로·박스에 같은 숫자가 겹치지 않게 합니다.",
-      "소리 퀴즈. 짧은 소리를 듣고 무엇인지 맞힙니다."
+      "소리 퀴즈. 짧은 소리를 듣고 무엇인지 맞힙니다.",
+      "행맨. 주제를 고른 뒤, 한 글자씩 또는 낱말 전체를 맞힙니다.",
+      "낱말 섞기. 뒤섞인 글자를 보고 원래 낱말을 맞힙니다.",
+      "뜻 맞히기. 뜻을 읽고 그 낱말을 맞힙니다."
     ],
     "g2": "전통·보드",
     "g2_items": [
@@ -361,7 +367,7 @@
       "AI 세계 여행. 가고 싶은 곳을 말하면, 가볼 곳과 여행 비용 계획을 안내받습니다.",
       "AI 인물 여행. 가상의 인물, 저작권이 사라진 문학 속 인물, 또는 역사 시대의 인물과 대화를 나눕니다."
     ],
-    "ai_note": "AI 게임 네 가지는 Claude, GPT, Gemini, Ollama 중 하나의 연결이 필요합니다. 나머지 열두 가지는 API 키 없이 바로 즐길 수 있습니다.",
+    "ai_note": "AI 게임 네 가지는 Claude, GPT, Gemini, Ollama 중 하나의 연결이 필요합니다. 나머지 열다섯 가지는 API 키 없이 바로 즐길 수 있습니다.",
     "lang_h3": "언어",
     "lang_p": "다놀은 9개 언어를 지원합니다. 한국어, 영어, 독일어, 프랑스어, 스페인어, 러시아어, 중국어, 일본어, 아랍어입니다.",
     "how_h3": "어떻게 쓰나",
@@ -451,21 +457,21 @@
       "설치 파일과(선택) Ollama를 둘 디스크 여유 공간."
     ],
     "dl_dabom_warn": "새 설치 파일을 처음 실행할 때 Windows가 보안 경고를 띄울 수 있습니다. 이 파일들은 dabom.org에 올린 다봄 공식 패키지입니다.",
-    "dl_danol_h3": "다놀 1.3.3 (Windows)",
+    "dl_danol_h3": "다놀 1.3.5 (Windows)",
     "dl_danol_lead": "이 zip은 다놀 정식 전체 패키지입니다. <code>danol_setup_full.exe</code>와 <code>OllamaSetup.exe</code>가 들어 있습니다. 두 파일을 같은 폴더에 푼 뒤 <code>danol_setup_full.exe</code>를 실행하십시오.",
-    "dl_danol_btn": "다놀 1.3.3 Windows 다운로드, danol_setup_full.zip, 약 1.34GB",
+    "dl_danol_btn": "다놀 1.3.5 Windows 다운로드, danol_setup_full.zip, 약 1.61GB",
     "dl_danol_file_h3": "다놀 파일 정보",
     "dl_danol_file_items": [
       "파일 이름: danol_setup_full.zip",
       "내용: danol_setup_full.exe, OllamaSetup.exe",
-      "버전: 1.3.3",
-      "크기: 1.34GB (1,437,212,062바이트)",
-      "날짜: 2026년 9월 24일"
+      "버전: 1.3.5",
+      "크기: 1.61GB (1,614,687,598바이트)",
+      "날짜: 2026년 11월 28일"
     ],
     "dl_danol_need_h3": "다놀에 필요한 것",
     "dl_danol_need_items": [
       "Windows 10 이상, 64비트",
-      "내려받기용으로 약 1.4GB, 다놀과(선택 시) Ollama 설치 공간이 더 필요합니다.",
+      "내려받기용으로 약 1.7GB, 다놀과(선택 시) Ollama 설치 공간이 더 필요합니다.",
       "zip을 풀어 두 설치 파일이 같은 폴더에 있게 한 뒤 danol_setup_full.exe를 실행하세요.",
       "다놀 설치에 관리자 계정은 필요 없습니다. 현재 사용자 폴더에 설치됩니다.",
       "클라우드 API 키는 선택 사항입니다. 로컬 AI는 이 패키지의 Ollama로 쓸 수 있습니다."
@@ -631,18 +637,21 @@
     "footer_by": "Erstellt von Cheongrak",
     "about_h2": "Über diese Website",
     "about_lead": "Dabom.org ist die Heimat von <strong>The Dabom Project</strong>. Unser Ziel: blinden und sehbehinderten Menschen weltweit Computer und KI nutzbar zu machen.",
-    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.1.6 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.1.6 (Lernen und Forschung), <strong>Sonada</strong> 1.5.0 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.2.0 (Videoschnitt per Tastatur) und <strong>Danol</strong> 1.3.3 (barrierefreie Spiele).",
+    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.1.6 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.1.6 (Lernen und Forschung), <strong>Sonada</strong> 1.5.0 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.2.0 (Videoschnitt per Tastatur) und <strong>Danol</strong> 1.3.5 (barrierefreie Spiele).",
     "about_p2": "Diese Seite gibt es in neun Sprachen. Nutzen Sie die Sprachliste oben. Ihre Wahl wird auf diesem Computer gespeichert. Ist die Computersprache keine der neun, öffnet die Seite auf Englisch, damit Sie eine Sprache wählen können.",
     "danol_h2": "Danol",
     "danol_intro": "Danol ist für Menschen mit Screenreader oder für alle, die per Klang und Tastatur spielen möchten. Menüs, Züge und Ergebnisse werden vorgelesen. Soundeffekte markieren wichtige Momente. Nirgendwo braucht man eine Maus. Mit Esc kehren Sie aus jedem Spiel zur Liste zurück.",
-    "games_h3": "Sechzehn Spiele",
+    "games_h3": "Neunzehn Spiele",
     "games_lead": "Die Liste steht wie im Programm in fünf Gruppen.",
     "g1": "Denken und Erkunden",
     "g1_items": [
       "Code-Rätsel. Erraten Sie eine versteckte Zahl per Zahlen-Baseball oder knacken Sie einen vierstelligen Code.",
       "Flottenkampf. Finden und versenken Sie vier Schiffe auf einem 8×8-Meer.",
       "Sudoku. Füllen Sie ein 9×9-Gitter, ohne dass sich Ziffern in Zeile, Spalte oder Block wiederholen.",
-      "Sound-Quiz. Hören Sie einen kurzen Clip und raten Sie den Klang."
+      "Sound-Quiz. Hören Sie einen kurzen Clip und raten Sie den Klang.",
+      "Galgenmännchen. Wählen Sie ein Thema und raten Sie Buchstabe für Buchstabe oder das ganze Wort.",
+      "Buchstabensalat. Sehen Sie die Buchstaben eines Wortes durcheinander und stellen Sie das Wort wieder her.",
+      "Begriff raten. Lesen Sie einen Hinweis und tippen Sie das Wort."
     ],
     "g2": "Tradition und Brett",
     "g2_items": [
@@ -668,7 +677,7 @@
       "KI-Weltreise. Nennen Sie einen Ort, hören Sie Sehenswürdigkeiten und planen Sie Reise und Budget mit der KI.",
       "KI-Charakterreise. Unterhalten Sie sich mit einer fiktiven Person, einer gemeinfreien Literaturfigur oder einer historischen Gestalt."
     ],
-    "ai_note": "Die vier KI-Spiele brauchen Claude, GPT, Gemini oder Ollama. Die anderen zwölf laufen ohne API-Schlüssel.",
+    "ai_note": "Die vier KI-Spiele brauchen Claude, GPT, Gemini oder Ollama. Die anderen fünfzehn laufen ohne API-Schlüssel.",
     "lang_h3": "Sprachen",
     "lang_p": "Danol unterstützt 9 Sprachen: Koreanisch, Englisch, Deutsch, Französisch, Spanisch, Russisch, Chinesisch, Japanisch und Arabisch.",
     "how_h3": "So nutzen Sie es",
@@ -758,21 +767,21 @@
       "Genug freien Speicher für Installer und optional Ollama."
     ],
     "dl_dabom_warn": "Windows kann beim ersten Start eines neuen Installers eine Sicherheitswarnung zeigen. Diese Dateien sind die offiziellen Dabom-Pakete von dabom.org.",
-    "dl_danol_h3": "Danol 1.3.3 für Windows",
+    "dl_danol_h3": "Danol 1.3.5 für Windows",
     "dl_danol_lead": "Dieses Zip ist das offizielle Vollpaket für Danol mit <code>danol_setup_full.exe</code> und <code>OllamaSetup.exe</code>.",
-    "dl_danol_btn": "Danol 1.3.3 für Windows herunterladen, danol_setup_full.zip, ca. 1,34 GB",
+    "dl_danol_btn": "Danol 1.3.5 für Windows herunterladen, danol_setup_full.zip, ca. 1,61 GB",
     "dl_danol_file_h3": "Danol-Dateidetails",
     "dl_danol_file_items": [
       "Dateiname: danol_setup_full.zip",
       "Inhalt: danol_setup_full.exe und OllamaSetup.exe",
-      "Version: 1.3.3",
-      "Größe: 1,34 GB (1.437.212.062 Bytes)",
-      "Datum: 24. September 2026"
+      "Version: 1.3.5",
+      "Größe: 1,61 GB (1.614.687.598 Bytes)",
+      "Datum: 28. November 2026"
     ],
     "dl_danol_need_h3": "Was Sie für Danol brauchen",
     "dl_danol_need_items": [
       "Windows 10 oder neuer, 64-Bit",
-      "Etwa 1,4 GB freier Speicher für den Download, plus Platz für Danol und (falls gewählt) Ollama.",
+      "Etwa 1,7 GB freier Speicher für den Download, plus Platz für Danol und (falls gewählt) Ollama.",
       "Zip so entpacken, dass beide Setup-Dateien im selben Ordner bleiben, dann danol_setup_full.exe starten.",
       "Kein Administratorkonto nötig für Danol. Der Installer legt Danol in Ihren Benutzerordner.",
       "Cloud-API-Schlüssel sind optional. Lokale KI kann Ollama aus diesem Paket nutzen."

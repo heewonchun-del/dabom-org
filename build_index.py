@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(r"d:\dev\dabom-org")
+ROOT = Path(__file__).resolve().parent  # 스크립트가 있는 폴더 기준(고정 경로에 쓰지 않음)
 EXTRA = json.loads((ROOT / "i18n_extra.json").read_text(encoding="utf-8"))
 MT_TARGETS = json.loads((ROOT / "mt_targets.json").read_text(encoding="utf-8"))
 OLD = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -28,7 +28,7 @@ DOWNLOAD_MATHEON = (
 )
 DOWNLOAD_DANOL = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "danol-v1.3.3/danol_setup_full.zip"
+    "danol-v1.3.5/danol_setup_full.zip"
 )
 DOWNLOAD_SONADA = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"

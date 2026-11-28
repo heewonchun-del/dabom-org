@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(r"d:\dev\dabom-org")
+ROOT = Path(__file__).resolve().parent  # 스크립트가 있는 폴더 기준(고정 경로에 쓰지 않음)
 DABOM_INTRO = Path(r"d:\dev\installer\dabom\docs")
 MATHEON_INTRO = Path(r"d:\dev\comp\matheon_multilingual\docs")
 
