@@ -13,7 +13,7 @@ The first two applications are Dabom v3.0 and Matheon.
 Dabom focuses on everyday life assistance through AI vision, screen reading, and audio output.
 Matheon focuses on study, research, and knowledge work in an accessible environment.
 
-The Dabom Project was created by Cheongrak with the belief that artificial intelligence can become a meaningful, respectful companion for people who experience the world primarily through non-visual means.
+The Dabom Project was created with the belief that artificial intelligence can become a meaningful, respectful companion for people who experience the world primarily through non-visual means.
 
 The project is committed to building tools that are practical, understandable, and humane — not impressive in isolation, but genuinely useful in everyday life.
 
@@ -23,7 +23,7 @@ The project is committed to building tools that are practical, understandable, a
 다봄은 AI 시각 인식, 화면 설명, 음성 출력을 통한 일상생활 지원에 집중합니다.
 마테온은 화면 낭독기 환경에서의 학습, 연구, 지식 작업을 지원합니다.
 
-The Dabom Project는 청락이 창립했습니다. 시각이 아닌 다른 방식으로 세상을 경험하는 분들에게 인공지능이 의미 있고 존중받는 동반자가 될 수 있다는 믿음에서 출발했습니다.
+The Dabom Project는 시각이 아닌 다른 방식으로 세상을 경험하는 분들에게 인공지능이 의미 있고 존중받는 동반자가 될 수 있다는 믿음에서 출발했습니다.
 
 이 프로젝트는 단독으로 인상적인 기술이 아니라, 일상에서 진정으로 유용한 — 실용적이고, 이해하기 쉽고, 인간적인 도구를 만드는 데 헌신합니다.
 
