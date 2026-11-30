@@ -130,6 +130,9 @@ def sonada_block(lang: str, t: dict) -> str:
         {ul(t['sonada_new_items'])}
         <h3>{t['sonada_share_h3']}</h3>
         <p>{t['sonada_share_p']}</p>
+        <h3>{t['sonada_thanks_h3']}</h3>
+        <p>{t['sonada_thanks_p']}</p>
+        <p>{t['sonada_thanks_credit']}</p>
         <p><a href="#download-sonada">{t['goto_dl_sonada']}</a></p>
     </div>"""
 
