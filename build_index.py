@@ -16,7 +16,7 @@ ICON_IMG = re.search(
 ).group(1)
 DOWNLOAD_DABOM = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "dabom-v3.1.6/Dabom_Setup_Full.exe"
+    "dabom-v3.2.0/Dabom_Setup_Full.exe"
 )
 DOWNLOAD_OLLAMA = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
@@ -24,15 +24,15 @@ DOWNLOAD_OLLAMA = (
 )
 DOWNLOAD_MATHEON = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "matheon-v4.1.6/Matheon_Setup_Full.exe"
+    "matheon-v4.2.0/Matheon_Setup_Full.exe"
 )
 DOWNLOAD_DANOL = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "danol-v1.3.5/danol_setup_full.zip"
+    "danol-v1.4.0/danol_setup_full.zip"
 )
 DOWNLOAD_SONADA = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "sonada-v1.5.0/Sonada_Setup_Full.exe"
+    "sonada-v1.6.9/Sonada_Setup_Full.exe"
 )
 DOWNLOAD_SF2 = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
@@ -40,7 +40,7 @@ DOWNLOAD_SF2 = (
 )
 DOWNLOAD_VIDIANA = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "vidiana-v1.2.0/vidiana_full.exe"
+    "vidiana-v1.3.0/vidiana_full.exe"
 )
 
 LANG_META = [
@@ -420,7 +420,7 @@ def main() -> None:
   "alternateName": "다봄",
   "applicationCategory": "AccessibilityApplication",
   "operatingSystem": "Windows 10 or later, 64-bit",
-  "softwareVersion": "3.1.6",
+  "softwareVersion": "3.2.0",
   "inLanguage": {json.dumps(CODES, ensure_ascii=False)},
   "description": "An AI-based Windows daily-life assistant for people who are blind or have low vision.",
   "downloadUrl": "{DOWNLOAD_DABOM}",
