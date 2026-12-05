@@ -15,11 +15,11 @@
     "tagline": "AI tools that help blind and low-vision people use computers and understand the world around them.",
     "about_h2": "About this site",
     "about_lead": "Dabom.org is the home of <strong>The Dabom Project</strong>. Our aim is to help blind and low-vision people everywhere benefit from computers and AI.",
-    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.1.6 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.1.6 (learning and research), <strong>Sonada</strong> 1.5.0 (keyboard music and score entry), <strong>Vidiana</strong> 1.2.0 (keyboard video editing), and <strong>Danol</strong> 1.3.5 (accessible games).",
+    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.2.0 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.2.0 (learning and research), <strong>Sonada</strong> 1.6.9 (keyboard music and score entry), <strong>Vidiana</strong> 1.3.0 (keyboard video editing), and <strong>Danol</strong> 1.4.0 (accessible games).",
     "about_p2": "This page is available in nine languages. Use the language list at the top. Your choice is remembered on this computer. If your computer language is not one of the nine, the page opens in English so you can pick a language.",
     "danol_h2": "Danol",
     "danol_intro": "Danol is for people who use a screen reader, or who prefer to play by sound and keyboard. Menus, moves, and results are spoken. Sound effects mark important moments. There is no place that needs a mouse. From any game, Esc returns you to the game list.",
-    "games_h3": "Nineteen games",
+    "games_h3": "Twenty games",
     "games_lead": "The list is arranged in five groups, as in the program.",
     "g1": "Reasoning and exploration",
     "g1_items": [
@@ -36,7 +36,8 @@
       "Reversi. Place stones on an 8 by 8 board and flip the stones you surround.",
       "Hex. Place stones to connect your own side of the board.",
       "Janggi. Korean chess, against the computer or with another person on the same computer.",
-      "Chess. International chess, with the same kind of play as Janggi, including castling, en passant, and promotion."
+      "Chess. International chess, with the same kind of play as Janggi, including castling, en passant, and promotion.",
+      "Gomoku. Place stones on a 15 by 15 board and be the first to line up five. Fours and open threes are announced by sound."
     ],
     "g3": "Sensory and action",
     "g3_items": [
@@ -55,7 +56,7 @@
       "AI World Travel. Name a place, hear what to visit, and plan a trip and a budget with the AI.",
       "AI Character Journey. Spend time in conversation with a fictional person, a public-domain literary figure, or a character in a historical setting."
     ],
-    "ai_note": "The four AI games need a connection to Claude, GPT, Gemini, or Ollama. The other fifteen games work without an API key.",
+    "ai_note": "The four AI games need a connection to Claude, GPT, Gemini, or Ollama. The other sixteen games work without an API key.",
     "lang_h3": "Languages",
     "lang_p": "Danol supports 9 languages: Korean, English, German, French, Spanish, Russian, Chinese, Japanese, and Arabic.",
     "how_h3": "How you use it",
@@ -128,13 +129,13 @@
     "goto_dl_danol": "Go to the Danol download",
     "dl_dabom_h3": "Dabom 3.1 for Windows",
     "dl_dabom_lead": "Download the full installer. For local AI with Ollama, also download <code>OllamaSetup.exe</code> into the <strong>same folder</strong>, then run <code>Dabom_Setup_Full.exe</code>. The setup wizard can install Ollama when that file is present. If you already use Ollama, you only need the Dabom installer.",
-    "dl_dabom_btn": "Download Dabom 3.1.6 Full — Dabom_Setup_Full.exe, about 1.69 GB",
+    "dl_dabom_btn": "Download Dabom 3.2.0 Full — Dabom_Setup_Full.exe, about 1.69 GB",
     "dl_ollama_btn": "Download OllamaSetup.exe (optional, about 1.39 GB)",
     "dl_dabom_file_h3": "Dabom file details",
     "dl_dabom_file_items": [
       "Dabom_Setup_Full.exe — full program install (required).",
       "OllamaSetup.exe — optional local AI engine installer (same folder as the Dabom installer).",
-      "Version 3.1. Windows 10 or later, 64-bit.",
+      "Version 3.2. Windows 10 or later, 64-bit.",
       "Published by The Dabom Project on dabom.org."
     ],
     "dl_dabom_need_h3": "What you need for Dabom",
@@ -145,16 +146,16 @@
       "Enough free disk space for the installer and optional Ollama."
     ],
     "dl_dabom_warn": "Windows may show a security warning the first time you run a new installer. These files are the official Dabom packages published on dabom.org.",
-    "dl_danol_h3": "Danol 1.3.5 for Windows",
+    "dl_danol_h3": "Danol 1.4.0 for Windows",
     "dl_danol_lead": "This zip is the official full package for Danol. It contains <code>danol_setup_full.exe</code> and <code>OllamaSetup.exe</code>. Extract both into the same folder, then run <code>danol_setup_full.exe</code>.",
-    "dl_danol_btn": "Download Danol 1.3.5 for Windows, danol_setup_full.zip, about 1.61 GB",
+    "dl_danol_btn": "Download Danol 1.4.0 for Windows, danol_setup_full.zip, about 1.61 GB",
     "dl_danol_file_h3": "Danol file details",
     "dl_danol_file_items": [
       "File name: danol_setup_full.zip",
       "Contents: danol_setup_full.exe and OllamaSetup.exe",
-      "Version: 1.3.5",
-      "Size: 1.61 GB (1,614,687,598 bytes)",
-      "Date: 28 November 2026"
+      "Version: 1.4.0",
+      "Size: 1.61 GB (1,614,782,430 bytes)",
+      "Date: 5 December 2026"
     ],
     "dl_danol_need_h3": "What you need for Danol",
     "dl_danol_need_items": [
@@ -187,7 +188,7 @@
     "nav_matheon": "Matheon",
     "matheon_h2": "Matheon",
     "matheon_lead": "Matheon is an AI-based Windows learning and research assistant for visually impaired users.",
-    "matheon_intro": "<strong>Matheon</strong> 4.1.6 is a Windows AI research and learning assistant for visually impaired users and everyone who loves to learn. Named after the Greek mathēsis (\"learning\"), <strong>Matheon</strong> carries the motto \"Love of learning.\" It is built so you can use every feature from start to finish with only a screen reader and the keyboard.",
+    "matheon_intro": "<strong>Matheon</strong> 4.2.0 is a Windows AI research and learning assistant for visually impaired users and everyone who loves to learn. Named after the Greek mathēsis (\"learning\"), <strong>Matheon</strong> carries the motto \"Love of learning.\" It is built so you can use every feature from start to finish with only a screen reader and the keyboard.",
     "matheon_why_h3": "Why we made Matheon",
     "matheon_why_p": "Research and study mean reading long texts, asking questions, organizing notes, and searching again. Matheon brings that flow into one place. It works naturally with SenseReader, NVDA, and other major screen readers, and Ctrl+F1 key help makes shortcuts easy to learn.",
     "matheon_feat_h3": "What you can do with Matheon now",
@@ -213,14 +214,14 @@
     "matheon_ai_h3": "AI connection",
     "matheon_ai_p": "Cloud AI needs an API key. <strong>Ollama</strong> local AI is also supported. Place <code>OllamaSetup.exe</code> next to the Full installer to offer Ollama during setup.",
     "goto_dl_matheon": "Go to the Matheon download",
-    "dl_matheon_h3": "Matheon 4.1.6 for Windows",
+    "dl_matheon_h3": "Matheon 4.2.0 for Windows",
     "dl_matheon_lead": "Download the full installer. For local AI with Ollama, also download <code>OllamaSetup.exe</code> into the <strong>same folder</strong>, then run <code>Matheon_Setup_Full.exe</code>.",
-    "dl_matheon_btn": "Download Matheon 4.1.6 Full — Matheon_Setup_Full.exe, about 1.48 GB",
+    "dl_matheon_btn": "Download Matheon 4.2.0 Full — Matheon_Setup_Full.exe, about 1.48 GB",
     "dl_matheon_file_h3": "Matheon file details",
     "dl_matheon_file_items": [
       "Matheon_Setup_Full.exe — full program install (required).",
       "OllamaSetup.exe — optional local AI (same folder).",
-      "Version 4.1.6. Windows 10 or later, 64-bit.",
+      "Version 4.2.0. Windows 10 or later, 64-bit.",
       "Published by The Dabom Project on dabom.org."
     ],
     "dl_matheon_need_h3": "What you need for Matheon",
@@ -234,7 +235,7 @@
     "nav_sonada": "Sonada",
     "sonada_h2": "Sonada",
     "sonada_lead": "Sonada is a keyboard-first Windows studio for blind and low-vision musicians.",
-    "sonada_intro": "<strong>Sonada</strong> 1.5.0 lets you write the contents of a score with a screen reader and the keyboard, without tracing a staff by eye. Entering a note plays that track's instrument briefly, and F4 reads the voice, bar, beat, and pitch.",
+    "sonada_intro": "<strong>Sonada</strong> 1.6.9 lets you write the contents of a score with a screen reader and the keyboard, without tracing a staff by eye. Entering a note plays that track's instrument briefly, and F4 reads the voice, bar, beat, and pitch.",
     "sonada_why_h3": "Ways to enter notes that were already there",
     "sonada_why_p": "These ways remain in 1.5.0. What was missing was writing a score as note names and note values.",
     "sonada_was_items": [
@@ -256,15 +257,15 @@
     "sonada_thanks_p": "Sonada 1.6.4 can sing with Chiaki, a free multilingual singing voice. Its creator, Chiaki.C, kindly allowed Sonada to download Chiaki from its official page and to include four sample songs made with it, so that blind and visually impaired users can sing with Sonada for free. The Dabom Project thanks Chiaki.C sincerely.",
     "sonada_thanks_credit": "Chiaki voicebank by Chiaki.C — <a href=\"https://chiaki.ch\">https://chiaki.ch</a>",
     "goto_dl_sonada": "Go to the Sonada download",
-    "dl_sonada_h3": "Sonada 1.5.0",
+    "dl_sonada_h3": "Sonada 1.6.9",
     "dl_sonada_lead": "A first install uses the Full setup. For the extra SoundFonts, save <code>sf2.zip</code> in the same folder as the setup, then run the setup. It unpacks the pack from there.",
-    "dl_sonada_btn": "Download Sonada 1.5.0 Full — Sonada_Setup_Full.exe, about 1.8 GB",
+    "dl_sonada_btn": "Download Sonada 1.6.9 Full — Sonada_Setup_Full.exe, about 1.8 GB",
     "dl_sonada_sf2_btn": "Extra SoundFont pack — sf2.zip, about 1.3 GB",
     "dl_sonada_file_h3": "Sonada file details",
     "dl_sonada_file_items": [
       "Sonada_Setup_Full.exe — the program, manuals, built-in sounds, and AI tools.",
       "sf2.zip — extra SoundFonts. Place it in the same folder as the setup and the installer unpacks it.",
-      "Version 1.5.0. Windows 10 or later, 64-bit.",
+      "Version 1.6.9. Windows 10 or later, 64-bit.",
       "Official packages from The Dabom Project · dabom.org."
     ],
     "dl_sonada_need_h3": "What you need for Sonada",
@@ -276,7 +277,7 @@
     "nav_vidiana": "Vidiana",
     "vidiana_h2": "Vidiana",
     "vidiana_lead": "Vidiana is a keyboard-first Windows video editor you can use without looking at the screen.",
-    "vidiana_intro": "<strong>Vidiana</strong> 1.2.0 takes you from import and trim through subtitles, music, MP4 export, and YouTube upload, using a screen reader and the keyboard. “So you can tell your story on video, even without seeing the screen.”",
+    "vidiana_intro": "<strong>Vidiana</strong> 1.3.0 takes you from import and trim through subtitles, music, MP4 export, and YouTube upload, using a screen reader and the keyboard. “So you can tell your story on video, even without seeing the screen.”",
     "vidiana_how_h3": "How to start",
     "vidiana_how_items": [
       "Windows, a screen reader (Sense Reader, NVDA, JAWS, Narrator, and others), and a keyboard. A mouse is optional.",
@@ -294,13 +295,13 @@
     ],
     "vidiana_note": "Vidiana does not do visual color grading. Screen description, Ask AI, and subtitle translation need local AI (Ollama) or a cloud AI key. Play, selection, split, and status keys match Sonada where they can.",
     "goto_dl_vidiana": "Go to the Vidiana download",
-    "dl_vidiana_h3": "Vidiana 1.2.0",
+    "dl_vidiana_h3": "Vidiana 1.3.0",
     "dl_vidiana_lead": "A first install uses the Full setup. It installs with administrator rights.",
-    "dl_vidiana_btn": "Download Vidiana 1.2.0 Full — vidiana_full.exe, about 1.3 GB",
+    "dl_vidiana_btn": "Download Vidiana 1.3.0 Full — vidiana_full.exe, about 1.3 GB",
     "dl_vidiana_file_h3": "Vidiana file details",
     "dl_vidiana_file_items": [
       "vidiana_full.exe — the program, manuals, speech recognition, and natural voices.",
-      "Version 1.2.0. Windows 10 or later, 64-bit.",
+      "Version 1.3.0. Windows 10 or later, 64-bit.",
       "Official package from The Dabom Project · dabom.org."
     ],
     "dl_vidiana_need_h3": "What you need for Vidiana",
@@ -326,11 +327,11 @@
     "tagline": "시각장애인이 컴퓨터와 AI로 세상을 더 잘 쓰도록 돕는 도구.",
     "about_h2": "이 사이트 소개",
     "about_lead": "Dabom.org는 <strong>The Dabom Project</strong>의 홈입니다. 시각장애인이 컴퓨터와 AI의 도움을 받아 일상과 정보에 다가가도록 하는 것이 목적입니다.",
-    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.1.6 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.1.6, 키보드 작곡·녹음 <strong>소나다</strong> 1.5.0, 키보드 영상 편집 <strong>비디아나</strong> 1.2.0, 접근성 게임 모음 <strong>다놀</strong> 1.3.5도 받을 수 있습니다.",
+    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.2.0 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.2.0, 키보드 작곡·녹음 <strong>소나다</strong> 1.6.9, 키보드 영상 편집 <strong>비디아나</strong> 1.3.0, 접근성 게임 모음 <strong>다놀</strong> 1.4.0도 받을 수 있습니다.",
     "about_p2": "이 페이지는 아홉 개 언어로 되어 있습니다. 위쪽 언어 목록을 쓰십시오. 선택한 언어는 이 컴퓨터에 기억됩니다. 컴퓨터 언어가 아홉 개에 없으면 영어로 연 뒤, 언어를 고를 수 있습니다.",
     "danol_h2": "다놀",
     "danol_intro": "다놀은 화면 낭독기를 쓰거나, 소리와 키보드로 놀고 싶은 사람을 위한 프로그램입니다. 메뉴, 수, 결과를 읽어 줍니다. 중요한 순간에는 효과음이 납니다. 마우스가 필요한 곳은 없습니다. 어느 게임에서든 Esc를 누르면 게임 목록으로 돌아옵니다.",
-    "games_h3": "19가지 게임",
+    "games_h3": "20가지 게임",
     "games_lead": "프로그램 안의 목록과 같이, 다섯 묶음으로 나뉩니다.",
     "g1": "추론·탐색",
     "g1_items": [
@@ -347,7 +348,8 @@
       "오델로. 8칸 곱하기 8칸 판에 돌을 놓고, 끼운 상대 돌을 뒤집습니다.",
       "헥스. 돌을 놓아 자기 진영을 연결합니다.",
       "장기. 한국 장기를, 컴퓨터와 두거나 같은 컴퓨터에서 둘이 둡니다.",
-      "체스. 국제 체스입니다. 장기와 같은 방식으로 두며, 캐슬링, 앙파상, 폰 승진을 포함합니다."
+      "체스. 국제 체스입니다. 장기와 같은 방식으로 두며, 캐슬링, 앙파상, 폰 승진을 포함합니다.",
+      "오목. 15x15 판에 돌을 놓아 다섯 개를 먼저 잇는 게임입니다. 넷과 열린 셋은 소리로 알려 줍니다."
     ],
     "g3": "감각·액션",
     "g3_items": [
@@ -366,7 +368,7 @@
       "AI 세계 여행. 가고 싶은 곳을 말하면, 가볼 곳과 여행 비용 계획을 안내받습니다.",
       "AI 인물 여행. 가상의 인물, 저작권이 사라진 문학 속 인물, 또는 역사 시대의 인물과 대화를 나눕니다."
     ],
-    "ai_note": "AI 게임 네 가지는 Claude, GPT, Gemini, Ollama 중 하나의 연결이 필요합니다. 나머지 열다섯 가지는 API 키 없이 바로 즐길 수 있습니다.",
+    "ai_note": "AI 게임 네 가지는 Claude, GPT, Gemini, Ollama 중 하나의 연결이 필요합니다. 나머지 열여섯 가지는 API 키 없이 바로 즐길 수 있습니다.",
     "lang_h3": "언어",
     "lang_p": "다놀은 9개 언어를 지원합니다. 한국어, 영어, 독일어, 프랑스어, 스페인어, 러시아어, 중국어, 일본어, 아랍어입니다.",
     "how_h3": "어떻게 쓰나",
@@ -439,13 +441,13 @@
     "goto_dl_danol": "다놀 다운로드로 이동",
     "dl_dabom_h3": "다봄 3.1 (Windows)",
     "dl_dabom_lead": "전체 설치 파일을 받습니다. Ollama 로컬 AI를 쓰려면 <code>OllamaSetup.exe</code>도 <strong>같은 폴더</strong>에 받은 뒤 <code>Dabom_Setup_Full.exe</code>를 실행하십시오. 그 파일이 있으면 설치 마법사에서 Ollama를 함께 설치할 수 있습니다. 이미 Ollama를 쓰고 있으면 다봄 설치 파일만 있으면 됩니다.",
-    "dl_dabom_btn": "다봄 3.1.6 Full 다운로드 — Dabom_Setup_Full.exe, 약 1.69GB",
+    "dl_dabom_btn": "다봄 3.2.0 Full 다운로드 — Dabom_Setup_Full.exe, 약 1.69GB",
     "dl_ollama_btn": "OllamaSetup.exe 다운로드 (선택, 약 1.39GB)",
     "dl_dabom_file_h3": "다봄 파일 정보",
     "dl_dabom_file_items": [
       "Dabom_Setup_Full.exe — 프로그램 전체 설치(필수).",
       "OllamaSetup.exe — 선택용 로컬 AI 엔진 설치 파일(다봄 설치 파일과 같은 폴더).",
-      "버전 3.1. Windows 10 이상, 64비트.",
+      "버전 3.2. Windows 10 이상, 64비트.",
       "The Dabom Project가 dabom.org에 올린 공식 파일."
     ],
     "dl_dabom_need_h3": "다봄에 필요한 것",
@@ -456,16 +458,16 @@
       "설치 파일과(선택) Ollama를 둘 디스크 여유 공간."
     ],
     "dl_dabom_warn": "새 설치 파일을 처음 실행할 때 Windows가 보안 경고를 띄울 수 있습니다. 이 파일들은 dabom.org에 올린 다봄 공식 패키지입니다.",
-    "dl_danol_h3": "다놀 1.3.5 (Windows)",
+    "dl_danol_h3": "다놀 1.4.0 (Windows)",
     "dl_danol_lead": "이 zip은 다놀 정식 전체 패키지입니다. <code>danol_setup_full.exe</code>와 <code>OllamaSetup.exe</code>가 들어 있습니다. 두 파일을 같은 폴더에 푼 뒤 <code>danol_setup_full.exe</code>를 실행하십시오.",
-    "dl_danol_btn": "다놀 1.3.5 Windows 다운로드, danol_setup_full.zip, 약 1.61GB",
+    "dl_danol_btn": "다놀 1.4.0 Windows 다운로드, danol_setup_full.zip, 약 1.61GB",
     "dl_danol_file_h3": "다놀 파일 정보",
     "dl_danol_file_items": [
       "파일 이름: danol_setup_full.zip",
       "내용: danol_setup_full.exe, OllamaSetup.exe",
-      "버전: 1.3.5",
-      "크기: 1.61GB (1,614,687,598바이트)",
-      "날짜: 2026년 11월 28일"
+      "버전: 1.4.0",
+      "크기: 1.61GB (1,614,782,430바이트)",
+      "날짜: 2026년 12월 5일"
     ],
     "dl_danol_need_h3": "다놀에 필요한 것",
     "dl_danol_need_items": [
@@ -498,7 +500,7 @@
     "nav_matheon": "마테온",
     "matheon_h2": "마테온",
     "matheon_lead": "마테온은 시각장애인을 위한 AI 기반의 Windows용 학습·연구 보조 도구입니다.",
-    "matheon_intro": "<strong>마테온</strong>(<strong>Matheon</strong>) 4.1.6은 시각장애인과 일반 사용자 모두를 위한 Windows 전용 AI 연구·학습 보조 프로그램입니다. 'mathēsis(배움)'에서 이름을 따 온 <strong>마테온</strong>은 \"배움을 사랑함\"이라는 슬로건 아래, 스크린리더와 키보드만으로 처음부터 끝까지 모든 기능을 쓸 수 있도록 만들었습니다.",
+    "matheon_intro": "<strong>마테온</strong>(<strong>Matheon</strong>) 4.2.0은 시각장애인과 일반 사용자 모두를 위한 Windows 전용 AI 연구·학습 보조 프로그램입니다. 'mathēsis(배움)'에서 이름을 따 온 <strong>마테온</strong>은 \"배움을 사랑함\"이라는 슬로건 아래, 스크린리더와 키보드만으로 처음부터 끝까지 모든 기능을 쓸 수 있도록 만들었습니다.",
     "matheon_why_h3": "왜 마테온을 만들었나",
     "matheon_why_p": "연구와 학습에는 긴 글을 읽고, 질문하고, 정리하고, 다시 찾아보는 과정이 반복됩니다. 마테온은 그 흐름을 한곳에 모았습니다. 센스리더, NVDA 등 주요 스크린리더와 자연스럽게 맞물리며, Ctrl+F1 키 도움말로 기능과 핫키를 익히기 쉽습니다.",
     "matheon_feat_h3": "지금 마테온으로 할 수 있는 일",
@@ -524,14 +526,14 @@
     "matheon_ai_h3": "AI 연결",
     "matheon_ai_p": "클라우드 AI는 API 키가 필요합니다. <strong>Ollama</strong> 로컬 AI도 지원합니다. Full 설치 파일과 같은 폴더에 <code>OllamaSetup.exe</code>를 두면 설치 중 Ollama를 선택할 수 있습니다.",
     "goto_dl_matheon": "마테온 다운로드로 이동",
-    "dl_matheon_h3": "마테온 4.1.6 (Windows)",
+    "dl_matheon_h3": "마테온 4.2.0 (Windows)",
     "dl_matheon_lead": "전체 설치 파일을 받습니다. Ollama 로컬 AI를 쓰려면 <code>OllamaSetup.exe</code>도 <strong>같은 폴더</strong>에 받은 뒤 <code>Matheon_Setup_Full.exe</code>를 실행하십시오.",
-    "dl_matheon_btn": "마테온 4.1.6 Full 다운로드 — Matheon_Setup_Full.exe, 약 1.48GB",
+    "dl_matheon_btn": "마테온 4.2.0 Full 다운로드 — Matheon_Setup_Full.exe, 약 1.48GB",
     "dl_matheon_file_h3": "마테온 파일 정보",
     "dl_matheon_file_items": [
       "Matheon_Setup_Full.exe — 전체 프로그램 설치(필수).",
       "OllamaSetup.exe — 선택 로컬 AI(같은 폴더).",
-      "버전 4.1.6. Windows 10 이상, 64비트.",
+      "버전 4.2.0. Windows 10 이상, 64비트.",
       "The Dabom Project · dabom.org 공식 배포."
     ],
     "dl_matheon_need_h3": "마테온에 필요한 것",
@@ -545,7 +547,7 @@
     "nav_sonada": "소나다",
     "sonada_h2": "소나다",
     "sonada_lead": "소나다는 시각장애 음악인을 위한 키보드 중심 Windows 작곡·녹음 프로그램입니다.",
-    "sonada_intro": "<strong>소나다</strong>(<strong>Sonada</strong>) 1.5.0은 오선을 눈으로 짚지 않고, 스크린리더와 키보드만으로 악보의 내용을 쓰는 판입니다. 음을 넣는 순간 그 트랙의 악기가 짧게 울리고, F4가 지금 성부, 마디, 박, 음높이를 읽어 줍니다.",
+    "sonada_intro": "<strong>소나다</strong>(<strong>Sonada</strong>) 1.6.9은 오선을 눈으로 짚지 않고, 스크린리더와 키보드만으로 악보의 내용을 쓰는 판입니다. 음을 넣는 순간 그 트랙의 악기가 짧게 울리고, F4가 지금 성부, 마디, 박, 음높이를 읽어 줍니다.",
     "sonada_why_h3": "그동안 음을 넣던 방법",
     "sonada_why_p": "1.5.0에서도 아래 방법은 그대로입니다. 비어 있던 것은 음이름과 음표 값으로 악보를 써 내려가는 일이었습니다.",
     "sonada_was_items": [
@@ -567,15 +569,15 @@
     "sonada_thanks_p": "소나다 1.6.4는 무료 다국어 노래 목소리 Chiaki로 노래할 수 있습니다. Chiaki를 만드신 Chiaki.C 님께서, 시각장애인이 소나다로 무료로 노래를 만들 수 있도록, 소나다가 공식 페이지에서 Chiaki를 내려받게 하고 Chiaki로 만든 노래 샘플 네 곡을 설치본에 넣는 것을 흔쾌히 허락해 주셨습니다. 다봄 프로젝트는 Chiaki.C 님께 진심으로 감사드립니다.",
     "sonada_thanks_credit": "Chiaki voicebank by Chiaki.C — <a href=\"https://chiaki.ch\">https://chiaki.ch</a>",
     "goto_dl_sonada": "소나다 다운로드로 이동",
-    "dl_sonada_h3": "소나다 1.5.0",
+    "dl_sonada_h3": "소나다 1.6.9",
     "dl_sonada_lead": "처음 설치는 Full 설치 파일입니다. 추가 사운드폰트는 <code>sf2.zip</code>을 설치 파일과 같은 폴더에 받은 뒤 설치를 실행하면 함께 풀립니다.",
-    "dl_sonada_btn": "소나다 1.5.0 Full 다운로드 — Sonada_Setup_Full.exe, 약 1.8GB",
+    "dl_sonada_btn": "소나다 1.6.9 Full 다운로드 — Sonada_Setup_Full.exe, 약 1.8GB",
     "dl_sonada_sf2_btn": "추가 사운드폰트 팩 — sf2.zip, 약 1.3GB",
     "dl_sonada_file_h3": "소나다 파일 정보",
     "dl_sonada_file_items": [
       "Sonada_Setup_Full.exe — 프로그램, 매뉴얼, 기본 음색, AI 도구.",
       "sf2.zip — 추가 사운드폰트. 설치 파일과 같은 폴더에 두면 설치 중에 풀립니다.",
-      "버전 1.5.0. Windows 10 이상, 64비트.",
+      "버전 1.6.9. Windows 10 이상, 64비트.",
       "The Dabom Project · dabom.org 공식 배포."
     ],
     "dl_sonada_need_h3": "소나다에 필요한 것",
@@ -587,7 +589,7 @@
     "nav_vidiana": "비디아나",
     "vidiana_h2": "비디아나",
     "vidiana_lead": "비디아나는 화면을 보지 않고 영상을 편집하는, 키보드 중심 Windows 프로그램입니다.",
-    "vidiana_intro": "<strong>비디아나</strong>(<strong>Vidiana</strong>) 1.2.0은 스크린리더와 키보드만으로 가져오기, 자르기, 자막, 음악, MP4 내보내기, 유튜브 올리기까지 이어 갑니다. “보이지 않아도 내 이야기를 영상으로 담을 수 있도록.”",
+    "vidiana_intro": "<strong>비디아나</strong>(<strong>Vidiana</strong>) 1.3.0은 스크린리더와 키보드만으로 가져오기, 자르기, 자막, 음악, MP4 내보내기, 유튜브 올리기까지 이어 갑니다. “보이지 않아도 내 이야기를 영상으로 담을 수 있도록.”",
     "vidiana_how_h3": "이렇게 시작합니다",
     "vidiana_how_items": [
       "Windows, 스크린리더(센스리더, NVDA, JAWS, 내레이터 등), 키보드. 마우스는 없어도 됩니다.",
@@ -605,13 +607,13 @@
     ],
     "vidiana_note": "눈으로 보며 맞추는 고급 색 보정은 하지 않습니다. 화면 설명, AI에게 묻기, 자막 번역에는 내 컴퓨터 AI(Ollama)나 클라우드 AI 키가 필요합니다. 소나다와 재생, 선택, 나누기, 상태 읽기 키를 맞췄습니다.",
     "goto_dl_vidiana": "비디아나 다운로드로 이동",
-    "dl_vidiana_h3": "비디아나 1.2.0",
+    "dl_vidiana_h3": "비디아나 1.3.0",
     "dl_vidiana_lead": "처음 설치는 Full 설치 파일입니다. 관리자 권한으로 설치됩니다.",
-    "dl_vidiana_btn": "비디아나 1.2.0 Full 다운로드 — vidiana_full.exe, 약 1.3GB",
+    "dl_vidiana_btn": "비디아나 1.3.0 Full 다운로드 — vidiana_full.exe, 약 1.3GB",
     "dl_vidiana_file_h3": "비디아나 파일 정보",
     "dl_vidiana_file_items": [
       "vidiana_full.exe — 프로그램, 설명서, 음성 인식, 자연스러운 목소리.",
-      "버전 1.2.0. Windows 10 이상, 64비트.",
+      "버전 1.3.0. Windows 10 이상, 64비트.",
       "The Dabom Project · dabom.org 공식 배포."
     ],
     "dl_vidiana_need_h3": "비디아나에 필요한 것",
@@ -637,11 +639,11 @@
     "tagline": "KI-Werkzeuge, die blinden und sehbehinderten Menschen helfen, Computer und die Welt um sie herum zu nutzen.",
     "about_h2": "Über diese Website",
     "about_lead": "Dabom.org ist die Heimat von <strong>The Dabom Project</strong>. Unser Ziel: blinden und sehbehinderten Menschen weltweit Computer und KI nutzbar zu machen.",
-    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.1.6 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.1.6 (Lernen und Forschung), <strong>Sonada</strong> 1.5.0 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.2.0 (Videoschnitt per Tastatur) und <strong>Danol</strong> 1.3.5 (barrierefreie Spiele).",
+    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.2.0 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.2.0 (Lernen und Forschung), <strong>Sonada</strong> 1.6.9 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.3.0 (Videoschnitt per Tastatur) und <strong>Danol</strong> 1.4.0 (barrierefreie Spiele).",
     "about_p2": "Diese Seite gibt es in neun Sprachen. Nutzen Sie die Sprachliste oben. Ihre Wahl wird auf diesem Computer gespeichert. Ist die Computersprache keine der neun, öffnet die Seite auf Englisch, damit Sie eine Sprache wählen können.",
     "danol_h2": "Danol",
     "danol_intro": "Danol ist für Menschen mit Screenreader oder für alle, die per Klang und Tastatur spielen möchten. Menüs, Züge und Ergebnisse werden vorgelesen. Soundeffekte markieren wichtige Momente. Nirgendwo braucht man eine Maus. Mit Esc kehren Sie aus jedem Spiel zur Liste zurück.",
-    "games_h3": "Neunzehn Spiele",
+    "games_h3": "Zwanzig Spiele",
     "games_lead": "Die Liste steht wie im Programm in fünf Gruppen.",
     "g1": "Denken und Erkunden",
     "g1_items": [
@@ -658,7 +660,8 @@
       "Reversi. Setzen Sie Steine auf ein 8×8-Brett und drehen Sie umzingelte Steine um.",
       "Hex. Verbinden Sie Ihre Brettränder mit Steinen.",
       "Janggi. Koreanisches Schach gegen den Computer oder zu zweit am gleichen Rechner.",
-      "Schach. Internationales Schach wie Janggi, inkl. Rochade, en passant und Umwandlung."
+      "Schach. Internationales Schach wie Janggi, inkl. Rochade, en passant und Umwandlung.",
+      "Gomoku. Setzen Sie Steine auf ein 15x15-Brett und bilden Sie als Erster fünf in einer Reihe. Vierer und offene Dreier werden per Ton angesagt."
     ],
     "g3": "Sinn und Aktion",
     "g3_items": [
@@ -677,7 +680,7 @@
       "KI-Weltreise. Nennen Sie einen Ort, hören Sie Sehenswürdigkeiten und planen Sie Reise und Budget mit der KI.",
       "KI-Charakterreise. Unterhalten Sie sich mit einer fiktiven Person, einer gemeinfreien Literaturfigur oder einer historischen Gestalt."
     ],
-    "ai_note": "Die vier KI-Spiele brauchen Claude, GPT, Gemini oder Ollama. Die anderen fünfzehn laufen ohne API-Schlüssel.",
+    "ai_note": "Die vier KI-Spiele brauchen Claude, GPT, Gemini oder Ollama. Die anderen sechzehn laufen ohne API-Schlüssel.",
     "lang_h3": "Sprachen",
     "lang_p": "Danol unterstützt 9 Sprachen: Koreanisch, Englisch, Deutsch, Französisch, Spanisch, Russisch, Chinesisch, Japanisch und Arabisch.",
     "how_h3": "So nutzen Sie es",
@@ -750,13 +753,13 @@
     "goto_dl_danol": "Zum Danol-Download",
     "dl_dabom_h3": "Dabom 3.1 für Windows",
     "dl_dabom_lead": "Laden Sie den Vollinstaller. Für lokale KI mit Ollama laden Sie <code>OllamaSetup.exe</code> in denselben Ordner und starten dann <code>Dabom_Setup_Full.exe</code>.",
-    "dl_dabom_btn": "Dabom 3.1.6 Full herunterladen — Dabom_Setup_Full.exe, ca. 1,81 GB",
+    "dl_dabom_btn": "Dabom 3.2.0 Full herunterladen — Dabom_Setup_Full.exe, ca. 1,81 GB",
     "dl_ollama_btn": "Download OllamaSetup.exe (optional, about 1.39 GB)",
     "dl_dabom_file_h3": "Dabom-Dateidetails",
     "dl_dabom_file_items": [
       "Dabom_Setup_Full.exe — vollständige Programminstallation (erforderlich).",
       "OllamaSetup.exe — optionaler lokaler KI-Installer (gleicher Ordner).",
-      "Version 3.1. Windows 10 oder neuer, 64-Bit.",
+      "Version 3.2. Windows 10 oder neuer, 64-Bit.",
       "Veröffentlicht von The Dabom Project auf dabom.org."
     ],
     "dl_dabom_need_h3": "Was Sie für Dabom brauchen",
@@ -767,16 +770,16 @@
       "Genug freien Speicher für Installer und optional Ollama."
     ],
     "dl_dabom_warn": "Windows kann beim ersten Start eines neuen Installers eine Sicherheitswarnung zeigen. Diese Dateien sind die offiziellen Dabom-Pakete von dabom.org.",
-    "dl_danol_h3": "Danol 1.3.5 für Windows",
+    "dl_danol_h3": "Danol 1.4.0 für Windows",
     "dl_danol_lead": "Dieses Zip ist das offizielle Vollpaket für Danol mit <code>danol_setup_full.exe</code> und <code>OllamaSetup.exe</code>.",
-    "dl_danol_btn": "Danol 1.3.5 für Windows herunterladen, danol_setup_full.zip, ca. 1,61 GB",
+    "dl_danol_btn": "Danol 1.4.0 für Windows herunterladen, danol_setup_full.zip, ca. 1,61 GB",
     "dl_danol_file_h3": "Danol-Dateidetails",
     "dl_danol_file_items": [
       "Dateiname: danol_setup_full.zip",
       "Inhalt: danol_setup_full.exe und OllamaSetup.exe",
-      "Version: 1.3.5",
-      "Größe: 1,61 GB (1.614.687.598 Bytes)",
-      "Datum: 28. November 2026"
+      "Version: 1.4.0",
+      "Größe: 1,61 GB (1.614.782.430 Bytes)",
+      "Datum: 5. Dezember 2026"
     ],
     "dl_danol_need_h3": "Was Sie für Danol brauchen",
     "dl_danol_need_items": [
@@ -836,14 +839,14 @@
     "matheon_ai_h3": "AI connection",
     "matheon_ai_p": "Cloud AI needs an API key. <strong>Ollama</strong> local AI is also supported. Place <code>OllamaSetup.exe</code> next to the Full installer to offer Ollama during setup.",
     "goto_dl_matheon": "Go to the Matheon download",
-    "dl_matheon_h3": "Matheon 4.1.6 for Windows",
+    "dl_matheon_h3": "Matheon 4.2.0 for Windows",
     "dl_matheon_lead": "Download the full installer. For local AI with Ollama, also download <code>OllamaSetup.exe</code> into the <strong>same folder</strong>, then run <code>Matheon_Setup_Full.exe</code>.",
-    "dl_matheon_btn": "Download Matheon 4.1.6 Full — Matheon_Setup_Full.exe, about 1.48 GB",
+    "dl_matheon_btn": "Download Matheon 4.2.0 Full — Matheon_Setup_Full.exe, about 1.48 GB",
     "dl_matheon_file_h3": "Matheon file details",
     "dl_matheon_file_items": [
       "Matheon_Setup_Full.exe — full program install (required).",
       "OllamaSetup.exe — optional local AI (same folder).",
-      "Version 4.1.6. Windows 10 or later, 64-bit.",
+      "Version 4.2.0. Windows 10 or later, 64-bit.",
       "Published by The Dabom Project on dabom.org."
     ],
     "dl_matheon_need_h3": "What you need for Matheon",
@@ -857,7 +860,7 @@
     "nav_sonada": "Sonada",
     "sonada_h2": "Sonada",
     "sonada_lead": "Sonada ist ein tastaturorientiertes Windows-Studio für blinde und sehbehinderte Musiker.",
-    "sonada_intro": "<strong>Sonada</strong> 1.5.0 schreibt den Inhalt einer Partitur mit Screenreader und Tastatur, ohne die Notenzeilen mit den Augen zu verfolgen. Beim Eingeben erklingt kurz das Instrument der Spur, und F4 liest Stimme, Takt, Zählzeit und Tonhöhe.",
+    "sonada_intro": "<strong>Sonada</strong> 1.6.9 schreibt den Inhalt einer Partitur mit Screenreader und Tastatur, ohne die Notenzeilen mit den Augen zu verfolgen. Beim Eingeben erklingt kurz das Instrument der Spur, und F4 liest Stimme, Takt, Zählzeit und Tonhöhe.",
     "sonada_why_h3": "Wege, die es schon gab",
     "sonada_why_p": "Diese Wege bleiben in 1.5.0. Gefehlt hat das Schreiben einer Partitur aus Notennamen und Notenwerten.",
     "sonada_was_items": [
@@ -879,15 +882,15 @@
     "sonada_thanks_p": "Sonada 1.6.4 kann mit Chiaki singen, einer kostenlosen mehrsprachigen Gesangsstimme. Ihr Schöpfer Chiaki.C hat freundlicherweise erlaubt, dass Sonada Chiaki von der offiziellen Seite herunterlädt und vier damit erstellte Beispiellieder mitliefert, damit blinde und sehbehinderte Menschen mit Sonada kostenlos singen können. The Dabom Project dankt Chiaki.C von Herzen.",
     "sonada_thanks_credit": "Chiaki voicebank by Chiaki.C — <a href=\"https://chiaki.ch\">https://chiaki.ch</a>",
     "goto_dl_sonada": "Zum Sonada-Download",
-    "dl_sonada_h3": "Sonada 1.5.0",
+    "dl_sonada_h3": "Sonada 1.6.9",
     "dl_sonada_lead": "Die Erstinstallation ist die Full-Datei. Für die zusätzlichen SoundFonts <code>sf2.zip</code> in denselben Ordner wie das Setup legen und das Setup starten. Es entpackt das Paket von dort.",
-    "dl_sonada_btn": "Sonada 1.5.0 Full herunterladen — Sonada_Setup_Full.exe, etwa 1,8 GB",
+    "dl_sonada_btn": "Sonada 1.6.9 Full herunterladen — Sonada_Setup_Full.exe, etwa 1,8 GB",
     "dl_sonada_sf2_btn": "Zusätzliches SoundFont-Paket — sf2.zip, etwa 1,3 GB",
     "dl_sonada_file_h3": "Sonada-Dateien",
     "dl_sonada_file_items": [
       "Sonada_Setup_Full.exe — Programm, Handbücher, eingebaute Klänge und KI-Werkzeuge.",
       "sf2.zip — zusätzliche SoundFonts. Liegt sie neben dem Setup, entpackt sie der Installer.",
-      "Version 1.5.0. Windows 10 oder neuer, 64-Bit.",
+      "Version 1.6.9. Windows 10 oder neuer, 64-Bit.",
       "Offizielle Pakete von The Dabom Project · dabom.org."
     ],
     "dl_sonada_need_h3": "Was Sie für Sonada brauchen",
@@ -899,7 +902,7 @@
     "nav_vidiana": "Vidiana",
     "vidiana_h2": "Vidiana",
     "vidiana_lead": "Vidiana ist ein tastaturorientierter Videoeditor für Windows, den Sie ohne Blick auf den Bildschirm benutzen.",
-    "vidiana_intro": "<strong>Vidiana</strong> 1.2.0 führt mit Screenreader und Tastatur vom Import und Schnitt über Untertitel und Musik bis zum MP4-Export und YouTube-Upload. „So können Sie Ihre Geschichte als Video erzählen, auch ohne den Bildschirm zu sehen.“",
+    "vidiana_intro": "<strong>Vidiana</strong> 1.3.0 führt mit Screenreader und Tastatur vom Import und Schnitt über Untertitel und Musik bis zum MP4-Export und YouTube-Upload. „So können Sie Ihre Geschichte als Video erzählen, auch ohne den Bildschirm zu sehen.“",
     "vidiana_how_h3": "So fangen Sie an",
     "vidiana_how_items": [
       "Windows, ein Screenreader (Sense Reader, NVDA, JAWS, Narrator und andere) und eine Tastatur. Eine Maus ist nicht nötig.",
@@ -917,13 +920,13 @@
     ],
     "vidiana_note": "Eine visuelle Farbkorrektur gibt es nicht. Bildbeschreibung, Frage an die KI und Untertitelübersetzung brauchen lokale KI (Ollama) oder einen Cloud-KI-Schlüssel. Wiedergabe, Auswahl, Schnitt und Statuslesen sind wo möglich wie bei Sonada.",
     "goto_dl_vidiana": "Zum Vidiana-Download",
-    "dl_vidiana_h3": "Vidiana 1.2.0",
+    "dl_vidiana_h3": "Vidiana 1.3.0",
     "dl_vidiana_lead": "Die Erstinstallation ist die Full-Datei. Sie wird mit Administratorrechten installiert.",
-    "dl_vidiana_btn": "Vidiana 1.2.0 Full herunterladen — vidiana_full.exe, etwa 1,3 GB",
+    "dl_vidiana_btn": "Vidiana 1.3.0 Full herunterladen — vidiana_full.exe, etwa 1,3 GB",
     "dl_vidiana_file_h3": "Vidiana-Dateien",
     "dl_vidiana_file_items": [
       "vidiana_full.exe — Programm, Handbücher, Spracherkennung und natürliche Stimmen.",
-      "Version 1.2.0. Windows 10 oder neuer, 64-Bit.",
+      "Version 1.3.0. Windows 10 oder neuer, 64-Bit.",
       "Offizielles Paket von The Dabom Project · dabom.org."
     ],
     "dl_vidiana_need_h3": "Was Sie für Vidiana brauchen",

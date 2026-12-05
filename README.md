@@ -8,8 +8,11 @@ Large installers are **not** stored in this git tree. Links on the page point to
 
 | Product | Release tag | Assets |
 |--------|-------------|--------|
-| Dabom 3.1 | `dabom-v3.1` | `Dabom_Setup_Full.exe`, `OllamaSetup.exe` (optional; same folder) |
-| Danol 1.3 | `danol-v1.3` | `danol_setup_full.zip` (exe + Ollama) |
+| Dabom 3.2.0 | `dabom-v3.2.0` | `Dabom_Setup_Full.exe` (optional `OllamaSetup.exe` from `dabom-v3.1.6`, same folder) |
+| Matheon 4.2.0 | `matheon-v4.2.0` | `Matheon_Setup_Full.exe` (optional `OllamaSetup.exe` from `dabom-v3.1.6`) |
+| Sonada 1.6.9 | `sonada-v1.6.9` | `Sonada_Setup_Full.exe` (optional `sf2.zip` from `sonada-v1.5.0`) |
+| Vidiana 1.3.0 | `vidiana-v1.3.0` | `vidiana_full.exe` |
+| Danol 1.4.0 | `danol-v1.4.0` | `danol_setup_full.zip` (exe + Ollama) |
 
 Dabom Full + Ollama cannot be one zip (over GitHub’s ~2 GB per-file limit), so they are separate downloads.
 
