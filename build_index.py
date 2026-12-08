@@ -24,7 +24,7 @@ DOWNLOAD_OLLAMA = (
 )
 DOWNLOAD_MATHEON = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "matheon-v4.2.0/Matheon_Setup_Full.exe"
+    "matheon-v4.3.0/Matheon_Setup_Full.exe"
 )
 DOWNLOAD_DANOL = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
