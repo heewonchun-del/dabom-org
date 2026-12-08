@@ -199,6 +199,7 @@
       "Editing &amp; documents: Write and edit in the editor, footnotes, marks, AI notes",
       "Editing &amp; documents: PDF reading and summary, dictionary, MP3 and TTS export",
       "Editing &amp; documents: Audio and video script extraction (transcription)",
+      "Editing &amp; documents: Document commands (Ctrl+J) — open Word, Hangul and PDF files, read tables and equations by ear, save as Word and Hangul",
       "Tools &amp; daily use: Voice input and voice memos, RSS news reader",
       "Tools &amp; daily use: User-defined hotkeys, cloud sync",
       "Tools &amp; daily use: AI setup guide (Help menu)"
@@ -511,6 +512,7 @@
       "편집·문서: 편집창에서 글 작성·수정, 각주·마크, AI 노트",
       "편집·문서: PDF 읽기·요약, 언어사전, MP3·TTS보내기",
       "편집·문서: 오디오·비디오 스크립트 추출(전사)",
+      "편집·문서: 문서 명령(Ctrl+J) — Word·한글·PDF 열기, 표·수식 소리로 읽기, Word·한글로 저장",
       "도구·생활: 음성 입력·음성 메모, RSS 뉴스 리더",
       "도구·생활: 사용자 핫키 정의, 클라우드 동기화",
       "도구·생활: AI 설정 안내(도움말 메뉴)"
@@ -826,6 +828,7 @@
     "matheon_feat_items": [
       "AI dialogue and research: cloud AI and local Ollama, Q&A, academic search, Wikipedia",
       "Editing and documents: editor, PDF reading and summary, dictionary, transcription",
+      "Document commands (Ctrl+J): open Word, Hangul and PDF files, tables and equations, save as Word and Hangul",
       "Tools: voice input, RSS, custom hotkeys, cloud sync"
     ],
     "matheon_lang_h3": "Use it in nine languages",

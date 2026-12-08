@@ -195,6 +195,7 @@
     "matheon_feat_items": [
       "AI dialogue and research: cloud AI and local Ollama, Q&A, academic search, Wikipedia",
       "Editing and documents: editor, PDF reading and summary, dictionary, transcription",
+      "Document commands (Ctrl+J): open Word, Hangul and PDF files, tables and equations, save as Word and Hangul",
       "Tools: voice input, RSS, custom hotkeys, cloud sync"
     ],
     "matheon_lang_h3": "Use it in nine languages",
@@ -501,6 +502,7 @@
     "matheon_feat_items": [
       "AI dialogue and research: cloud AI and local Ollama, Q&A, academic search, Wikipedia",
       "Editing and documents: editor, PDF reading and summary, dictionary, transcription",
+      "Document commands (Ctrl+J): open Word, Hangul and PDF files, tables and equations, save as Word and Hangul",
       "Tools: voice input, RSS, custom hotkeys, cloud sync"
     ],
     "matheon_lang_h3": "Use it in nine languages",
@@ -806,6 +808,7 @@
     "matheon_feat_items": [
       "AI dialogue and research: cloud AI and local Ollama, Q&A, academic search, Wikipedia",
       "Editing and documents: editor, PDF reading and summary, dictionary, transcription",
+      "Document commands (Ctrl+J): open Word, Hangul and PDF files, tables and equations, save as Word and Hangul",
       "Tools: voice input, RSS, custom hotkeys, cloud sync"
     ],
     "matheon_lang_h3": "Use it in nine languages",
@@ -1112,6 +1115,7 @@
     "matheon_feat_items": [
       "AI dialogue and research: cloud AI and local Ollama, Q&A, academic search, Wikipedia",
       "Editing and documents: editor, PDF reading and summary, dictionary, transcription",
+      "Document commands (Ctrl+J): open Word, Hangul and PDF files, tables and equations, save as Word and Hangul",
       "Tools: voice input, RSS, custom hotkeys, cloud sync"
     ],
     "matheon_lang_h3": "Use it in nine languages",
@@ -1417,6 +1421,7 @@
     "matheon_feat_items": [
       "AI dialogue and research: cloud AI and local Ollama, Q&A, academic search, Wikipedia",
       "Editing and documents: editor, PDF reading and summary, dictionary, transcription",
+      "Document commands (Ctrl+J): open Word, Hangul and PDF files, tables and equations, save as Word and Hangul",
       "Tools: voice input, RSS, custom hotkeys, cloud sync"
     ],
     "matheon_lang_h3": "Use it in nine languages",
@@ -1722,6 +1727,7 @@
     "matheon_feat_items": [
       "AI dialogue and research: cloud AI and local Ollama, Q&A, academic search, Wikipedia",
       "Editing and documents: editor, PDF reading and summary, dictionary, transcription",
+      "Document commands (Ctrl+J): open Word, Hangul and PDF files, tables and equations, save as Word and Hangul",
       "Tools: voice input, RSS, custom hotkeys, cloud sync"
     ],
     "matheon_lang_h3": "Use it in nine languages",
