@@ -38,6 +38,10 @@ DOWNLOAD_SF2 = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
     "sonada-v1.5.0/sf2.zip"
 )
+DOWNLOAD_DBCAST = (
+    "https://github.com/heewonchun-del/dabom-org/releases/download/"
+    "dbcast-v3.4/DBCast_Setup.exe"
+)
 DOWNLOAD_VIDIANA = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
     "vidiana-v1.3.0/vidiana_full.exe"
@@ -152,6 +156,21 @@ def vidiana_block(lang: str, t: dict) -> str:
     </div>"""
 
 
+def dbcast_block(lang: str, t: dict) -> str:
+    return f"""
+    <div data-lang="{lang}" lang="{lang}">
+        <h2>{t['dbcast_h2']}</h2>
+        <p class="lead">{t['dbcast_lead']}</p>
+        <p>{t['dbcast_intro']}</p>
+        <h3>{t['dbcast_how_h3']}</h3>
+        {ul(t['dbcast_how_items'])}
+        <h3>{t['dbcast_feat_h3']}</h3>
+        {ul(t['dbcast_feat_items'])}
+        <p>{t['dbcast_note']}</p>
+        <p><a href="#download-dbcast">{t['goto_dl_dbcast']}</a></p>
+    </div>"""
+
+
 def danol_block(lang: str, t: dict) -> str:
     return f"""
     <div data-lang="{lang}" lang="{lang}">
@@ -226,6 +245,16 @@ def dl_block(lang: str, t: dict) -> str:
         {ul(t['dl_vidiana_need_items'])}
         <div class="note">
             <p>{t['dl_vidiana_warn']}</p>
+        </div>
+        <h3 id="download-dbcast">{t['dl_dbcast_h3']}</h3>
+        <p>{t['dl_dbcast_lead']}</p>
+        <p><a class="button" href="{DOWNLOAD_DBCAST}">{t['dl_dbcast_btn']}</a></p>
+        <h4>{t['dl_dbcast_file_h3']}</h4>
+        {ul(t['dl_dbcast_file_items'])}
+        <h4>{t['dl_dbcast_need_h3']}</h4>
+        {ul(t['dl_dbcast_need_items'])}
+        <div class="note">
+            <p>{t['dl_dbcast_warn']}</p>
         </div>
         <h3 id="download-danol">{t['dl_danol_h3']}</h3>
         <p>{t['dl_danol_lead']}</p>
@@ -307,6 +336,7 @@ def main() -> None:
         <li data-lang="{c}"><a href="#matheon">{t['nav_matheon']}</a></li>
         <li data-lang="{c}"><a href="#sonada">{t['nav_sonada']}</a></li>
         <li data-lang="{c}"><a href="#vidiana">{t['nav_vidiana']}</a></li>
+        <li data-lang="{c}"><a href="#dbcast">{t['nav_dbcast']}</a></li>
         <li data-lang="{c}"><a href="#danol">{t['nav_danol']}</a></li>
         <li data-lang="{c}"><a href="#download">{t['nav_download']}</a></li>
         <li data-lang="{c}"><a href="#translate">{t['nav_translate']}</a></li>
@@ -351,6 +381,7 @@ def main() -> None:
     matheon = "\n".join(matheon_block(c, T[c]) for c in CODES)
     sonada = "\n".join(sonada_block(c, T[c]) for c in CODES)
     vidiana = "\n".join(vidiana_block(c, T[c]) for c in CODES)
+    dbcast = "\n".join(dbcast_block(c, T[c]) for c in CODES)
     danol = "\n".join(danol_block(c, T[c]) for c in CODES)
     download = "\n".join(dl_block(c, T[c]) for c in CODES)
     a11y = "\n".join(a11y_block(c, T[c]) for c in CODES)
@@ -747,6 +778,10 @@ footer a {{ color: #bfdbfe; }}
 
 <section id="vidiana">
 {vidiana}
+</section>
+
+<section id="dbcast">
+{dbcast}
 </section>
 
 <section id="danol">
