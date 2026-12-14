@@ -40,7 +40,7 @@ DOWNLOAD_SF2 = (
 )
 DOWNLOAD_DBCAST = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "dbcast-v3.4/DBCast_Setup.exe"
+    "dbcast-v3.5/DBCast_Setup.exe"
 )
 DOWNLOAD_VIDIANA = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
