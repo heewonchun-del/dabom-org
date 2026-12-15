@@ -12,7 +12,7 @@ Large installers are **not** stored in this git tree. Links on the page point to
 | Matheon 4.3.5 | `matheon-v4.3.5` | `Matheon_Setup_Full.exe` (optional `OllamaSetup.exe` from `dabom-v3.1.6`) |
 | Sonada 1.7.2 | `sonada-v1.7.2` | `Sonada_Setup_Full.exe` (optional `sf2.zip` from `sonada-v1.5.0`) |
 | Vidiana 1.3.2 | `vidiana-v1.3.2` | `vidiana_full.exe` |
-| DBCast 3.5.1 | `dbcast-v3.5.1` | `DBCast_Setup.exe` |
+| DBCast 3.6.2 | `dbcast-v3.6.2` | `DBCast_Setup.exe` |
 | Danol 1.4.1 | `danol-v1.4.1` | `danol_setup_full.zip` (exe + Ollama) |
 
 Dabom Full + Ollama cannot be one zip (over GitHub’s ~2 GB per-file limit), so they are separate downloads.
