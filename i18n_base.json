@@ -15,7 +15,7 @@
     "tagline": "AI tools that help blind and low-vision people use computers and understand the world around them.",
     "about_h2": "About this site",
     "about_lead": "Dabom.org is the home of <strong>The Dabom Project</strong>. Our aim is to help blind and low-vision people everywhere benefit from computers and AI.",
-    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.2.3 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.3.6 (learning and research), <strong>Sonada</strong> 1.7.2 (keyboard music and score entry), <strong>Vidiana</strong> 1.3.2 (keyboard video editing), <strong>DBCast</strong> 3.6.6 (internet radio, TV, and podcasts), and <strong>Danol</strong> 1.4.1 (accessible games).",
+    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.2.3 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.3.6 (learning and research), <strong>Sonada</strong> 1.7.2 (keyboard music and score entry), <strong>Vidiana</strong> 1.3.2 (keyboard video editing), <strong>DBCast</strong> 3.6.6 (internet radio, TV, and podcasts), and <strong>Danol</strong> 1.4.1 (accessible games). For mail, use <strong>DBMail</strong> 2.0.0 (keyboard-based mail).",
     "about_p2": "This page is available in nine languages. Use the language list at the top. Your choice is remembered on this computer. If your computer language is not one of the nine, the page opens in English so you can pick a language.",
     "danol_h2": "Danol",
     "danol_intro": "Danol is for people who use a screen reader, or who prefer to play by sound and keyboard. Menus, moves, and results are spoken. Sound effects mark important moments. There is no place that needs a mouse. From any game, Esc returns you to the game list.",
@@ -348,7 +348,45 @@
       "A screen reader and a keyboard. A mouse is optional.",
       "An internet connection to find and play stations, TV audio, and podcasts."
     ],
-    "dl_dbcast_warn": "Windows may show a security warning the first time you run a new installer. This file is the official DBCast package published on dabom.org."
+    "dl_dbcast_warn": "Windows may show a security warning the first time you run a new installer. This file is the official DBCast package published on dabom.org.",
+    "nav_dbmail": "DBMail",
+    "dbmail_h2": "DBMail",
+    "dbmail_lead": "DBMail reads and writes mail from Naver, Daum, Gmail and other services on Windows, and you can use it with the keyboard and a screen reader alone.",
+    "dbmail_intro": "<strong>DBMail</strong> 2.0.0 is a mail program made to be comfortable for blind users. Reading, writing, replying, attachments and the address book are all done with the keyboard, and the wording and order are tuned for screen readers.",
+    "dbmail_how_h3": "How to start",
+    "dbmail_how_items": [
+      "Windows, a screen reader (Sense Reader, NVDA, JAWS, Narrator, and others), and a keyboard. A mouse is optional.",
+      "The first time you run it, the Add account window opens. Choose your mail service (Naver, Daum, Gmail, or an IMAP service you enter yourself) and type your mail address and password. Use an app password if the service asks for one.",
+      "There are three tabs: Mail, Address book and Settings, switched with Ctrl+1, 2 and 3. Up and Down move through a list and Enter reads a mail. F1 opens the user manual, and Alt+F1 shows help for what you are doing."
+    ],
+    "dbmail_feat_h3": "What you can do",
+    "dbmail_feat_items": [
+      "Read, write, reply to and forward mail, and save or open attachments, all with the keyboard.",
+      "Keep several accounts and see the inboxes of all accounts in one list.",
+      "Deleting, moving and similar tasks run in the background without waiting for the server, and mail bodies are downloaded ahead so mail opens without waiting and can be read even without internet.",
+      "Block spam with rules and sort mail into folders by sender. There are also an address book, a signature and frequently used sentences.",
+      "Server notifications tell you about new mail at once, with a sound. You can back up your mail and settings.",
+      "The Mail and Tools menus are organized into submenus, and the setting categories are chosen with buttons.",
+      "The program checks for new versions by itself and tells you, and the Help menu lets you report a problem to the developer.",
+      "Nine languages are supported: Korean, English, German, French, Spanish, Russian, Japanese, Chinese and Arabic."
+    ],
+    "dbmail_note": "Your mail stays on the server; the lists and bodies you download to read are stored on your PC. Sending and receiving mail needs an internet connection. You do not need to install anything else.",
+    "goto_dl_dbmail": "Go to the DBMail download",
+    "dl_dbmail_h3": "DBMail 2.0.0",
+    "dl_dbmail_lead": "A first install uses the setup file below. It installs into your own account folder, so no administrator rights are needed. After that, updates arrive from inside the program.",
+    "dl_dbmail_btn": "Download DBMail 2.0.0 — DBMail_Setup.exe, about 51 MB",
+    "dl_dbmail_file_h3": "DBMail file details",
+    "dl_dbmail_file_items": [
+      "DBMail_Setup.exe — the program with everything it needs (the .NET runtime). You do not need to install anything else.",
+      "Version 2.0.0. Windows 10 or later, 64-bit.",
+      "Official package from The Dabom Project · dabom.org."
+    ],
+    "dl_dbmail_need_h3": "What you need for DBMail",
+    "dl_dbmail_need_items": [
+      "A screen reader and a keyboard. A mouse is optional.",
+      "An internet connection to send and receive mail, and an account with your mail service."
+    ],
+    "dl_dbmail_warn": "Windows may show a security warning the first time you run a new installer. This file is the official DBMail package published on dabom.org."
   },
   "ko": {
     "title": "다봄 | 시각장애인을 위한 AI 기반 Windows 생활 도우미 — Dabom.org",
@@ -366,7 +404,7 @@
     "tagline": "시각장애인이 컴퓨터와 AI로 세상을 더 잘 쓰도록 돕는 도구.",
     "about_h2": "이 사이트 소개",
     "about_lead": "Dabom.org는 <strong>The Dabom Project</strong>의 홈입니다. 시각장애인이 컴퓨터와 AI의 도움을 받아 일상과 정보에 다가가도록 하는 것이 목적입니다.",
-    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.2.3 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.3.6, 키보드 작곡·녹음 <strong>소나다</strong> 1.7.2, 키보드 영상 편집 <strong>비디아나</strong> 1.3.2, 인터넷 라디오·TV·팟캐스트 재생 <strong>디비캐스트</strong> 3.6.6, 접근성 게임 모음 <strong>다놀</strong> 1.4.1도 받을 수 있습니다.",
+    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.2.3 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.3.6, 키보드 작곡·녹음 <strong>소나다</strong> 1.7.2, 키보드 영상 편집 <strong>비디아나</strong> 1.3.2, 인터넷 라디오·TV·팟캐스트 재생 <strong>디비캐스트</strong> 3.6.6, 접근성 게임 모음 <strong>다놀</strong> 1.4.1도 받을 수 있습니다. 메일은 <strong>디비메일</strong> 2.0.0(키보드로 쓰는 메일)으로 읽고 씁니다.",
     "about_p2": "이 페이지는 아홉 개 언어로 되어 있습니다. 위쪽 언어 목록을 쓰십시오. 선택한 언어는 이 컴퓨터에 기억됩니다. 컴퓨터 언어가 아홉 개에 없으면 영어로 연 뒤, 언어를 고를 수 있습니다.",
     "danol_h2": "다놀",
     "danol_intro": "다놀은 화면 낭독기를 쓰거나, 소리와 키보드로 놀고 싶은 사람을 위한 프로그램입니다. 메뉴, 수, 결과를 읽어 줍니다. 중요한 순간에는 효과음이 납니다. 마우스가 필요한 곳은 없습니다. 어느 게임에서든 Esc를 누르면 게임 목록으로 돌아옵니다.",
@@ -699,7 +737,45 @@
       "화면 낭독기와 키보드. 마우스는 없어도 됩니다.",
       "방송국, TV 소리, 팟캐스트를 찾고 재생할 인터넷 연결."
     ],
-    "dl_dbcast_warn": "새 설치 파일을 처음 실행하면 Windows가 보안 경고를 보여 줄 수 있습니다. 이 파일은 dabom.org에 올린 디비캐스트 공식 배포본입니다."
+    "dl_dbcast_warn": "새 설치 파일을 처음 실행하면 Windows가 보안 경고를 보여 줄 수 있습니다. 이 파일은 dabom.org에 올린 디비캐스트 공식 배포본입니다.",
+    "nav_dbmail": "디비메일",
+    "dbmail_h2": "디비메일",
+    "dbmail_lead": "디비메일은 네이버, 다음, 지메일 같은 메일을 읽고 쓰는 Windows 프로그램으로, 화면을 보지 않고 키보드와 화면 낭독기만으로 쓸 수 있습니다.",
+    "dbmail_intro": "<strong>디비메일</strong> 2.0.0은 시각장애인이 쓰기 편하도록 만든 메일 프로그램입니다. 메일 읽기, 쓰기, 답장, 첨부 파일, 주소록을 모두 키보드로 하고, 화면 낭독기가 읽기 좋게 말과 순서를 다듬었습니다.",
+    "dbmail_how_h3": "시작하는 방법",
+    "dbmail_how_items": [
+      "Windows, 화면 낭독기(센스리더, NVDA, JAWS, 내레이터 등), 키보드. 마우스는 없어도 됩니다.",
+      "처음 실행하면 계정 추가 창이 열립니다. 메일 서비스(네이버, 다음, 지메일, 직접 입력한 IMAP)를 고르고 메일 주소와 비밀번호를 넣습니다. 서비스가 요구하면 앱 비밀번호를 씁니다.",
+      "탭은 메일, 주소록, 설정 세 개이고 Ctrl+1, 2, 3으로 옮깁니다. 위·아래 화살표로 목록을 옮기고 엔터로 메일을 읽습니다. F1은 사용 설명서이고, Alt+F1은 지금 하고 있는 일에 맞는 도움말입니다."
+    ],
+    "dbmail_feat_h3": "할 수 있는 일",
+    "dbmail_feat_items": [
+      "메일을 읽고, 쓰고, 답장하고, 전달하고, 첨부 파일을 저장하거나 엽니다. 모두 키보드로 합니다.",
+      "계정을 여러 개 두고, 모든 계정의 받은편지함을 한 목록으로 봅니다.",
+      "지우기, 옮기기 같은 일을 서버를 기다리지 않고 배경에서 처리하고, 메일 본문을 미리 받아 두어 기다림 없이 열며 인터넷이 없어도 읽습니다.",
+      "규칙으로 스팸을 막고 보낸 사람별로 메일함을 나눕니다. 주소록, 서명, 자주 쓰는 문장도 있습니다.",
+      "서버 알림으로 새 메일을 바로 알리고 알림음을 들려 줍니다. 메일과 설정을 백업합니다.",
+      "메일 메뉴와 도구 메뉴는 하위 메뉴로 정리되어 있고, 설정 분류는 단추로 고릅니다.",
+      "프로그램이 스스로 새 판을 확인해 알려 주고, 도움말 메뉴의 문제 알리기로 개발자에게 바로 보낼 수 있습니다.",
+      "한국어, 영어, 독일어, 프랑스어, 스페인어, 러시아어, 일본어, 중국어, 아랍어 아홉 언어를 지원합니다."
+    ],
+    "dbmail_note": "메일은 서버에 있고, 읽기 위해 받은 목록과 본문은 내 컴퓨터에 저장됩니다. 메일을 주고받으려면 인터넷 연결이 필요합니다. 따로 설치할 프로그램은 없습니다.",
+    "goto_dl_dbmail": "디비메일 다운로드로 가기",
+    "dl_dbmail_h3": "디비메일 2.0.0",
+    "dl_dbmail_lead": "처음 설치할 때는 아래 설치 파일을 받습니다. 내 계정 폴더에 설치되므로 관리자 권한이 필요 없습니다. 그 뒤로는 프로그램 안에서 업데이트를 받습니다.",
+    "dl_dbmail_btn": "디비메일 2.0.0 받기 — DBMail_Setup.exe, 약 51MB",
+    "dl_dbmail_file_h3": "디비메일 파일 정보",
+    "dl_dbmail_file_items": [
+      "DBMail_Setup.exe — 프로그램과 필요한 구성 요소(.NET 런타임)가 모두 들어 있습니다. 따로 설치할 것이 없습니다.",
+      "2.0.0판. Windows 10 이상, 64비트.",
+      "다봄 프로젝트 공식 배포본 · dabom.org."
+    ],
+    "dl_dbmail_need_h3": "디비메일을 쓰려면",
+    "dl_dbmail_need_items": [
+      "화면 낭독기와 키보드. 마우스는 없어도 됩니다.",
+      "메일을 받고 보낼 인터넷 연결, 그리고 쓰는 메일 서비스의 계정."
+    ],
+    "dl_dbmail_warn": "새 설치 파일을 처음 실행하면 Windows가 보안 경고를 보여 줄 수 있습니다. 이 파일은 dabom.org에 올린 디비메일 공식 배포본입니다."
   },
   "de": {
     "title": "Dabom | KI-Alltagsassistent für blinde und sehbehinderte Menschen — Dabom.org",
@@ -717,7 +793,7 @@
     "tagline": "KI-Werkzeuge, die blinden und sehbehinderten Menschen helfen, Computer und die Welt um sie herum zu nutzen.",
     "about_h2": "Über diese Website",
     "about_lead": "Dabom.org ist die Heimat von <strong>The Dabom Project</strong>. Unser Ziel: blinden und sehbehinderten Menschen weltweit Computer und KI nutzbar zu machen.",
-    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.2.3 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.3.6 (Lernen und Forschung), <strong>Sonada</strong> 1.7.2 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.3.2 (Videoschnitt per Tastatur), <strong>DBCast</strong> 3.6.6 (Internetradio, TV und Podcasts) und <strong>Danol</strong> 1.4.1 (barrierefreie Spiele).",
+    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.2.3 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.3.6 (Lernen und Forschung), <strong>Sonada</strong> 1.7.2 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.3.2 (Videoschnitt per Tastatur), <strong>DBCast</strong> 3.6.6 (Internetradio, TV und Podcasts) und <strong>Danol</strong> 1.4.1 (barrierefreie Spiele). Für Mails gibt es <strong>DBMail</strong> 2.0.0 (Mail per Tastatur).",
     "about_p2": "Diese Seite gibt es in neun Sprachen. Nutzen Sie die Sprachliste oben. Ihre Wahl wird auf diesem Computer gespeichert. Ist die Computersprache keine der neun, öffnet die Seite auf Englisch, damit Sie eine Sprache wählen können.",
     "danol_h2": "Danol",
     "danol_intro": "Danol ist für Menschen mit Screenreader oder für alle, die per Klang und Tastatur spielen möchten. Menüs, Züge und Ergebnisse werden vorgelesen. Soundeffekte markieren wichtige Momente. Nirgendwo braucht man eine Maus. Mit Esc kehren Sie aus jedem Spiel zur Liste zurück.",
@@ -1051,6 +1127,44 @@
       "Einen Screenreader und eine Tastatur. Eine Maus ist nicht nötig.",
       "Eine Internetverbindung, um Sender, TV-Ton und Podcasts zu finden und abzuspielen."
     ],
-    "dl_dbcast_warn": "Windows zeigt beim ersten Start eines neuen Installationsprogramms eventuell eine Sicherheitswarnung. Diese Datei ist das offizielle DBCast-Paket von dabom.org."
+    "dl_dbcast_warn": "Windows zeigt beim ersten Start eines neuen Installationsprogramms eventuell eine Sicherheitswarnung. Diese Datei ist das offizielle DBCast-Paket von dabom.org.",
+    "nav_dbmail": "DBMail",
+    "dbmail_h2": "DBMail",
+    "dbmail_lead": "DBMail liest und schreibt Mails von Naver, Daum, Gmail und anderen Diensten unter Windows und lässt sich allein mit Tastatur und Screenreader bedienen.",
+    "dbmail_intro": "<strong>DBMail</strong> 2.0.0 ist ein Mailprogramm, das für blinde Nutzer bequem gemacht ist. Lesen, Schreiben, Antworten, Anhänge und Adressbuch gehen alle per Tastatur, und Wortlaut und Reihenfolge sind auf Screenreader abgestimmt.",
+    "dbmail_how_h3": "So fangen Sie an",
+    "dbmail_how_items": [
+      "Windows, ein Screenreader (Sense Reader, NVDA, JAWS, Narrator und andere) und eine Tastatur. Eine Maus ist nicht nötig.",
+      "Beim ersten Start öffnet sich das Fenster „Konto hinzufügen“. Wählen Sie Ihren Maildienst (Naver, Daum, Gmail oder einen selbst eingegebenen IMAP-Dienst) und geben Sie Mailadresse und Passwort ein. Verwenden Sie ein App-Passwort, wenn der Dienst eines verlangt.",
+      "Es gibt drei Reiter: Mail, Adressbuch und Einstellungen, umschaltbar mit Strg+1, 2 und 3. Mit Pfeil auf und ab bewegen Sie sich durch eine Liste, mit Eingabe lesen Sie eine Mail. F1 öffnet das Benutzerhandbuch, Alt+F1 zeigt Hilfe zu dem, was Sie gerade tun."
+    ],
+    "dbmail_feat_h3": "Was Sie tun können",
+    "dbmail_feat_items": [
+      "Mails lesen, schreiben, beantworten und weiterleiten sowie Anhänge speichern oder öffnen, alles per Tastatur.",
+      "Mehrere Konten verwalten und die Posteingänge aller Konten in einer Liste sehen.",
+      "Löschen, Verschieben und Ähnliches laufen im Hintergrund, ohne auf den Server zu warten, und die Mailtexte werden vorab geladen, sodass Mails ohne Wartezeit und auch ohne Internet gelesen werden können.",
+      "Spam mit Regeln blockieren und Mails nach Absender in Ordner sortieren. Außerdem gibt es ein Adressbuch, eine Signatur und häufig benutzte Sätze.",
+      "Serverbenachrichtigungen melden neue Mails sofort mit einem Ton. Mails und Einstellungen lassen sich sichern.",
+      "Die Menüs „Mail“ und „Extras“ sind in Untermenüs gegliedert, und die Einstellungskategorien wählen Sie über Schaltflächen.",
+      "Das Programm prüft selbst auf neue Versionen und sagt Bescheid; über das Hilfemenü können Sie dem Entwickler ein Problem melden.",
+      "Neun Sprachen werden unterstützt: Koreanisch, Englisch, Deutsch, Französisch, Spanisch, Russisch, Japanisch, Chinesisch und Arabisch."
+    ],
+    "dbmail_note": "Ihre Mails bleiben auf dem Server; die zum Lesen geladenen Listen und Mailtexte werden auf Ihrem PC gespeichert. Zum Senden und Empfangen von Mails ist eine Internetverbindung nötig. Sie müssen nichts weiter installieren.",
+    "goto_dl_dbmail": "Zum DBMail-Download",
+    "dl_dbmail_h3": "DBMail 2.0.0",
+    "dl_dbmail_lead": "Für die Erstinstallation laden Sie die folgende Setup-Datei. Sie wird in Ihren eigenen Benutzerordner installiert, deshalb sind keine Administratorrechte nötig. Danach kommen Updates aus dem Programm selbst.",
+    "dl_dbmail_btn": "DBMail 2.0.0 herunterladen — DBMail_Setup.exe, etwa 51 MB",
+    "dl_dbmail_file_h3": "DBMail-Dateiinformationen",
+    "dl_dbmail_file_items": [
+      "DBMail_Setup.exe — das Programm mit allem, was es braucht (der .NET-Runtime). Sie müssen nichts weiter installieren.",
+      "Version 2.0.0. Windows 10 oder neuer, 64 Bit.",
+      "Offizielles Paket von The Dabom Project · dabom.org."
+    ],
+    "dl_dbmail_need_h3": "Was Sie für DBMail brauchen",
+    "dl_dbmail_need_items": [
+      "Einen Screenreader und eine Tastatur. Eine Maus ist nicht nötig.",
+      "Eine Internetverbindung zum Senden und Empfangen von Mails sowie ein Konto bei Ihrem Maildienst."
+    ],
+    "dl_dbmail_warn": "Beim ersten Start eines neuen Installationsprogramms zeigt Windows möglicherweise eine Sicherheitswarnung. Diese Datei ist das offizielle DBMail-Paket auf dabom.org."
   }
 }

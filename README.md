@@ -13,6 +13,7 @@ Large installers are **not** stored in this git tree. Links on the page point to
 | Sonada 1.7.2 | `sonada-v1.7.2` | `Sonada_Setup_Full.exe` (optional `sf2.zip` from `sonada-v1.5.0`) |
 | Vidiana 1.3.2 | `vidiana-v1.3.2` | `vidiana_full.exe` |
 | DBCast 3.6.6 | `dbcast-v3.6.6` | `DBCast_Setup.exe` |
+| DBMail 2.0.0 | `dbmail-v2.0.0` | `DBMail_Setup.exe` |
 | Danol 1.4.1 | `danol-v1.4.1` | `danol_setup_full.zip` (exe + Ollama) |
 
 Dabom Full + Ollama cannot be one zip (over GitHub’s ~2 GB per-file limit), so they are separate downloads.
