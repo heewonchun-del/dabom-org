@@ -44,7 +44,7 @@ DOWNLOAD_DBCAST = (
 )
 DOWNLOAD_DBMAIL = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "dbmail-v2.3.0/DBMail_Setup.exe"
+    "dbmail-v2.4.0/DBMail_Setup.exe"
 )
 DOWNLOAD_VIDIANA = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
