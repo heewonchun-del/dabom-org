@@ -40,7 +40,7 @@ DOWNLOAD_SF2 = (
 )
 DOWNLOAD_DBCAST = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "dbcast-v3.6.6/DBCast_Setup.exe"
+    "dbcast-v3.6.7/DBCast_Setup.exe"
 )
 DOWNLOAD_DBMAIL = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
