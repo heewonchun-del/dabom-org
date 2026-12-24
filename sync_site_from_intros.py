@@ -212,7 +212,7 @@ def dabom_from_intro(lang: str, raw: str) -> dict:
         "dabom_new_items": bullets(beginner)
         or (
             [
-                "NVDA, JAWS, 센스리더 등과 함께 씁니다. 메뉴와 단축키로 이동하고, 마우스는 쓰지 않아도 됩니다.",
+                "NVDA, JAWS 등 스크린리더와 함께 씁니다. 메뉴와 단축키로 이동하고, 마우스는 쓰지 않아도 됩니다.",
                 "설치 후 Alt+Shift+, 로 환경설정 → AI 설정에서 서비스와 API 키를 넣습니다.",
                 "Alt+Shift+D — 화면 묘사. F2 / F3 — 질문·답변 창. Ctrl+F1 — 키 도움말.",
                 "F1 또는 도움말 → 사용자 매뉴얼에서 기능별 설명을 찾습니다.",
@@ -345,7 +345,7 @@ def matheon_from_intro(lang: str, raw: str) -> dict:
         "matheon_why_h3": "왜 마테온을 만들었나" if lang == "ko" else "Why we made Matheon",
         "matheon_why_p": esc(re.sub(r"\s*\n\s*", " ", why).strip())
         or (
-            "연구와 학습의 읽기·질문·정리·검색 흐름을 한곳에 모았습니다. 센스리더·NVDA 등과 맞물리며 Ctrl+F1 키 도움말로 익히기 쉽습니다."
+            "연구와 학습의 읽기·질문·정리·검색 흐름을 한곳에 모았습니다. NVDA 등 스크린리더와 맞물리며 Ctrl+F1 키 도움말로 익히기 쉽습니다."
             if lang == "ko"
             else "Matheon brings reading, questions, notes, and search into one place. It works with SenseReader, NVDA, and Ctrl+F1 key help."
         ),
@@ -409,7 +409,7 @@ def matheon_from_intro(lang: str, raw: str) -> dict:
         "dl_matheon_need_h3": "마테온에 필요한 것" if lang == "ko" else "What you need for Matheon",
         "dl_matheon_need_items": [
             "A 64-bit Windows 10 or later PC." if lang != "ko" else "64비트 Windows 10 이상 PC.",
-            "A screen reader such as NVDA or SenseReader." if lang != "ko" else "NVDA·센스리더 등 스크린리더.",
+            "A screen reader such as NVDA or SenseReader." if lang != "ko" else "NVDA 등 스크린리더.",
             "An AI connection: cloud API key and/or Ollama." if lang != "ko" else "AI 연결: 클라우드 API 키 및/또는 Ollama.",
             "Enough free disk space for the installer and optional Ollama." if lang != "ko" else "설치 파일과(선택) Ollama를 둘 충분한 디스크 공간.",
         ],
