@@ -9,7 +9,7 @@ Large installers are **not** stored in this git tree. Links on the page point to
 | Product | Release tag | Assets |
 |--------|-------------|--------|
 | Dabom 3.3.2 | `dabom-v3.3.2` | `Dabom_Setup_Full.exe` (optional `OllamaSetup.exe` from `dabom-v3.1.6`, same folder) |
-| Matheon 4.5.0 | `matheon-v4.5.0` | `Matheon_Setup_Full.exe` (optional `OllamaSetup.exe` from `dabom-v3.1.6`) |
+| Matheon 4.6.0 | `matheon-v4.6.0` | `Matheon_Setup_Full.exe` (optional `OllamaSetup.exe` from `dabom-v3.1.6`) |
 | Sonada 1.7.3 | `sonada-v1.7.3` | `Sonada_Setup_Full.exe` (optional `sf2.zip` from `sonada-v1.5.0`) |
 | Vidiana 1.3.3 | `vidiana-v1.3.3` | `vidiana_full.exe` |
 | DBCast 3.6.7 | `dbcast-v3.6.7` | `DBCast_Setup.exe` |
