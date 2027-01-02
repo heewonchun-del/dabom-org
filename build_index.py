@@ -44,7 +44,7 @@ DOWNLOAD_DBCAST = (
 )
 DOWNLOAD_DBPLAYER = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
-    "dbplayer-v1.0.0/DBPlayer_Setup.exe"
+    "dbplayer-v1.0.3/DBPlayer_Setup.exe"
 )
 DOWNLOAD_DBMAIL = (
     "https://github.com/heewonchun-del/dabom-org/releases/download/"
