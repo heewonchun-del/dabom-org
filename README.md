@@ -13,6 +13,7 @@ Large installers are **not** stored in this git tree. Links on the page point to
 | Sonada 1.7.3 | `sonada-v1.7.3` | `Sonada_Setup_Full.exe` (optional `sf2.zip` from `sonada-v1.5.0`) |
 | Vidiana 1.3.3 | `vidiana-v1.3.3` | `vidiana_full.exe` |
 | DBCast 3.6.7 | `dbcast-v3.6.7` | `DBCast_Setup.exe` |
+| DBPlayer 1.0.0 | `dbplayer-v1.0.0` | `DBPlayer_Setup.exe` |
 | DBMail 2.4.2 | `dbmail-v2.4.2` | `DBMail_Setup.exe` |
 | Danol 1.4.2 | `danol-v1.4.2` | `danol_setup_full.zip` (exe + Ollama) |
 

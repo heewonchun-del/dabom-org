@@ -15,7 +15,7 @@
     "tagline": "AI tools that help blind and low-vision people use computers and understand the world around them.",
     "about_h2": "About this site",
     "about_lead": "Dabom.org is the home of <strong>The Dabom Project</strong>. Our aim is to help blind and low-vision people everywhere benefit from computers and AI.",
-    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.3.2 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.5.0 (learning and research), <strong>Sonada</strong> 1.7.3 (keyboard music and score entry), <strong>Vidiana</strong> 1.3.3 (keyboard video editing), <strong>DBCast</strong> 3.7 (internet radio, TV, and podcasts), and <strong>Danol</strong> 1.4.2 (accessible games). For mail, use <strong>DBMail</strong> 2.4.2 (keyboard-based mail).",
+    "about_p1": "The flagship program here is <strong>Dabom</strong> 3.3.2 — an AI-based Windows daily-life assistant. You can also download <strong>Matheon</strong> 4.7.0 (learning and research), <strong>Sonada</strong> 1.7.3 (keyboard music and score entry), <strong>Vidiana</strong> 1.3.3 (keyboard video editing), <strong>DBCast</strong> 3.7 (internet radio, TV, and podcasts), and <strong>Danol</strong> 1.4.2 (accessible games). For mail, use <strong>DBMail</strong> 2.4.2 (keyboard-based mail). You can also download the music player <strong>DBPlayer</strong> 1.0.0.",
     "about_p2": "This page is available in nine languages. Use the language list at the top. Your choice is remembered on this computer. If your computer language is not one of the nine, the page opens in English so you can pick a language.",
     "danol_h2": "Danol",
     "danol_intro": "Danol is for people who use a screen reader, or who prefer to play by sound and keyboard. Menus, moves, and results are spoken. Sound effects mark important moments. There is no place that needs a mouse. From any game, Esc returns you to the game list.",
@@ -188,7 +188,7 @@
     "nav_matheon": "Matheon",
     "matheon_h2": "Matheon",
     "matheon_lead": "Matheon is an AI-based Windows learning and research assistant for visually impaired users.",
-    "matheon_intro": "<strong>Matheon</strong> 4.5.0 is a Windows AI research and learning assistant for visually impaired users and everyone who loves to learn. Named after the Greek mathēsis (\"learning\"), <strong>Matheon</strong> carries the motto \"Love of learning.\" It is built so you can use every feature from start to finish with only a screen reader and the keyboard.",
+    "matheon_intro": "<strong>Matheon</strong> 4.7.0 is a Windows AI research and learning assistant for visually impaired users and everyone who loves to learn. Named after the Greek mathēsis (\"learning\"), <strong>Matheon</strong> carries the motto \"Love of learning.\" It is built so you can use every feature from start to finish with only a screen reader and the keyboard.",
     "matheon_why_h3": "Why we made Matheon",
     "matheon_why_p": "Research and study mean reading long texts, asking questions, organizing notes, and searching again. Matheon brings that flow into one place. It works naturally with SenseReader, NVDA, and other major screen readers, and Ctrl+F1 key help makes shortcuts easy to learn.",
     "matheon_feat_h3": "What you can do with Matheon now",
@@ -215,14 +215,14 @@
     "matheon_ai_h3": "AI connection",
     "matheon_ai_p": "Cloud AI needs an API key. <strong>Ollama</strong> local AI is also supported. Place <code>OllamaSetup.exe</code> next to the Full installer to offer Ollama during setup.",
     "goto_dl_matheon": "Go to the Matheon download",
-    "dl_matheon_h3": "Matheon 4.5.0 for Windows",
+    "dl_matheon_h3": "Matheon 4.7.0 for Windows",
     "dl_matheon_lead": "Download the full installer. For local AI with Ollama, also download <code>OllamaSetup.exe</code> into the <strong>same folder</strong>, then run <code>Matheon_Setup_Full.exe</code>.",
-    "dl_matheon_btn": "Download Matheon 4.5.0 Full — Matheon_Setup_Full.exe, about 1.49 GB",
+    "dl_matheon_btn": "Download Matheon 4.7.0 Full — Matheon_Setup_Full.exe, about 1.49 GB",
     "dl_matheon_file_h3": "Matheon file details",
     "dl_matheon_file_items": [
       "Matheon_Setup_Full.exe — full program install (required).",
       "OllamaSetup.exe — optional local AI (same folder).",
-      "Version 4.5.0. Windows 10 or later, 64-bit.",
+      "Version 4.7.0. Windows 10 or later, 64-bit.",
       "Published by The Dabom Project on dabom.org."
     ],
     "dl_matheon_need_h3": "What you need for Matheon",
@@ -390,7 +390,69 @@
       "A screen reader and a keyboard. A mouse is optional.",
       "An internet connection to send and receive mail, and an account with your mail service."
     ],
-    "dl_dbmail_warn": "Windows may show a security warning the first time you run a new installer. This file is the official DBMail package published on dabom.org."
+    "dl_dbmail_warn": "Windows may show a security warning the first time you run a new installer. This file is the official DBMail package published on dabom.org.",
+    "nav_dbplayer": "DBPlayer",
+    "dbplayer_h2": "Introducing DBPlayer",
+    "dbplayer_lead": "DBPlayer is a professional music player for Windows that brings together current audio technology. You can use it from start to finish with only the keyboard and a screen reader, without looking at the screen. It is made by The Dabom Project and is free.",
+    "dbplayer_sections": [
+      [
+        "Listen with good sound",
+        [
+          "It can send the sound in your files to the DAC without altering it. It supports WASAPI exclusive mode and ASIO, and you can also choose WASAPI shared mode, which shares the device with other Windows sounds.",
+          "It plays lossless files such as FLAC, WAV, AIFF, ALAC, APE and WavPack, as well as MP3, AAC, OGG, Opus and WMA. It also plays DSD files (DSF, DFF) and SACD ISO, unpacking DST-compressed SACDs as it plays. Depending on your DAC, you can play DSD natively, as DoP, or converted to PCM. Single-file albums with a CUE sheet are shown track by track."
+        ]
+      ],
+      [
+        "Made for screen readers",
+        [
+          "Every function works from the keyboard. It uses the standard Windows menus, lists and dialogs so that screen readers read them naturally, and the program tells you in words what you need to know.",
+          "There are three kinds of help so that you do not get lost. F1 opens the full manual, Alt+F1 tells you what you can do where you are, and Ctrl+F1 describes the keys you press."
+        ]
+      ],
+      [
+        "Build a well-organized music library",
+        [
+          "Register your music folders and you can browse by genre, composer, performer and conductor. Classical music is divided into categories, and libraries of hundreds of thousands of tracks are handled.",
+          "You can search by name and narrow results with several conditions. Favorites, star ratings and stamps that mark a place inside a track let you make your own lists. Arranging your folders according to the recommended scheme gives even more accurate grouping.",
+          "You can also edit album and track information, repair garbled text, find duplicate tracks and back up the library. Registering, searching and listening never change your audio files."
+        ]
+      ],
+      [
+        "Main features",
+        [
+          "Sound: room tuning, 10-band and 31-band equalizers, a parametric equalizer, convolution, EQ by genre, ReplayGain, upsampling and PCM to DSD conversion. Room tuning measures your room with a microphone and lowers booming bass. You can compare the original and the processed sound instantly, and with all effects off the sound is not changed.",
+          "Playback: gapless playback, repeat and shuffle, A-B repeat, scheduled playback, a sleep timer and global shortcut keys.",
+          "Network: send sound to a UPnP network renderer, or use DBPlayer as a renderer. You can also listen to music on a DLNA server.",
+          "Management and conversion: convert audio formats, convert whole folders, split files by CUE sheet and rip music CDs."
+        ]
+      ],
+      [
+        "More",
+        [
+          "Play a folder directly from its popup menu in File Explorer.",
+          "Find and listen to music on YouTube. It is for listening only and saves nothing to files.",
+          "If you wish, ask an AI to recommend albums. This needs AI setup.",
+          "Nine languages: Korean, English, Spanish, French, German, Japanese, Chinese, Russian and Arabic.",
+          "For 64-bit Windows 10 and 11. You do not need to install .NET separately."
+        ]
+      ]
+    ],
+    "goto_dl_dbplayer": "Go to the DBPlayer download",
+    "dl_dbplayer_h3": "DBPlayer 1.0.0 for Windows",
+    "dl_dbplayer_lead": "Download the setup file below. It installs into your own account folder, so no administrator rights are needed.",
+    "dl_dbplayer_btn": "Download DBPlayer 1.0.0 — DBPlayer_Setup.exe, about 55 MB",
+    "dl_dbplayer_file_h3": "DBPlayer file information",
+    "dl_dbplayer_file_items": [
+      "DBPlayer_Setup.exe — the program and the components it needs are all included. Nothing else to install.",
+      "Version 1.0.0. Windows 10 or later, 64-bit.",
+      "Official release of The Dabom Project · dabom.org."
+    ],
+    "dl_dbplayer_need_h3": "What you need for DBPlayer",
+    "dl_dbplayer_need_items": [
+      "A keyboard and, if you use one, a screen reader. No mouse is needed.",
+      "An internet connection only for online features such as YouTube."
+    ],
+    "dl_dbplayer_warn": "Windows may show a security warning the first time you run a new setup file. This file is the official DBPlayer release published on dabom.org."
   },
   "ko": {
     "title": "다봄 | 시각장애인을 위한 AI 기반 Windows 생활 도우미 — Dabom.org",
@@ -408,7 +470,7 @@
     "tagline": "시각장애인이 컴퓨터와 AI로 세상을 더 잘 쓰도록 돕는 도구.",
     "about_h2": "이 사이트 소개",
     "about_lead": "Dabom.org는 <strong>The Dabom Project</strong>의 홈입니다. 시각장애인이 컴퓨터와 AI의 도움을 받아 일상과 정보에 다가가도록 하는 것이 목적입니다.",
-    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.3.2 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.5.0, 키보드 작곡·녹음 <strong>소나다</strong> 1.7.3, 키보드 영상 편집 <strong>비디아나</strong> 1.3.3, 인터넷 라디오·TV·팟캐스트 재생 <strong>디비캐스트</strong> 3.7, 접근성 게임 모음 <strong>다놀</strong> 1.4.2도 받을 수 있습니다. 메일은 <strong>디비메일</strong> 2.4.2(키보드로 쓰는 메일)으로 읽고 씁니다.",
+    "about_p1": "대표 프로그램은 <strong>다봄</strong> 3.3.2 — AI 기반 Windows 생활 도우미입니다. 학습·연구 보조 <strong>마테온</strong> 4.7.0, 키보드 작곡·녹음 <strong>소나다</strong> 1.7.3, 키보드 영상 편집 <strong>비디아나</strong> 1.3.3, 인터넷 라디오·TV·팟캐스트 재생 <strong>디비캐스트</strong> 3.7, 접근성 게임 모음 <strong>다놀</strong> 1.4.2도 받을 수 있습니다. 메일은 <strong>디비메일</strong> 2.4.2(키보드로 쓰는 메일)으로 읽고 씁니다. 음악 플레이어 <strong>디비플레이어</strong> 1.0.0도 받을 수 있습니다.",
     "about_p2": "이 페이지는 아홉 개 언어로 되어 있습니다. 위쪽 언어 목록을 쓰십시오. 선택한 언어는 이 컴퓨터에 기억됩니다. 컴퓨터 언어가 아홉 개에 없으면 영어로 연 뒤, 언어를 고를 수 있습니다.",
     "danol_h2": "다놀",
     "danol_intro": "다놀은 화면 낭독기를 쓰거나, 소리와 키보드로 놀고 싶은 사람을 위한 프로그램입니다. 메뉴, 수, 결과를 읽어 줍니다. 중요한 순간에는 효과음이 납니다. 마우스가 필요한 곳은 없습니다. 어느 게임에서든 Esc를 누르면 게임 목록으로 돌아옵니다.",
@@ -581,7 +643,7 @@
     "nav_matheon": "마테온",
     "matheon_h2": "마테온",
     "matheon_lead": "마테온은 시각장애인을 위한 AI 기반의 Windows용 학습·연구 보조 도구입니다.",
-    "matheon_intro": "<strong>마테온</strong>(<strong>Matheon</strong>) 4.5.0은 시각장애인과 일반 사용자 모두를 위한 Windows 전용 AI 연구·학습 보조 프로그램입니다. 'mathēsis(배움)'에서 이름을 따 온 <strong>마테온</strong>은 \"배움을 사랑함\"이라는 슬로건 아래, 스크린리더와 키보드만으로 처음부터 끝까지 모든 기능을 쓸 수 있도록 만들었습니다.",
+    "matheon_intro": "<strong>마테온</strong>(<strong>Matheon</strong>) 4.7.0은 시각장애인과 일반 사용자 모두를 위한 Windows 전용 AI 연구·학습 보조 프로그램입니다. 'mathēsis(배움)'에서 이름을 따 온 <strong>마테온</strong>은 \"배움을 사랑함\"이라는 슬로건 아래, 스크린리더와 키보드만으로 처음부터 끝까지 모든 기능을 쓸 수 있도록 만들었습니다.",
     "matheon_why_h3": "왜 마테온을 만들었나",
     "matheon_why_p": "연구와 학습에는 긴 글을 읽고, 질문하고, 정리하고, 다시 찾아보는 과정이 반복됩니다. 마테온은 그 흐름을 한곳에 모았습니다. NVDA 등 주요 스크린리더와 자연스럽게 맞물리며, Ctrl+F1 키 도움말로 기능과 핫키를 익히기 쉽습니다.",
     "matheon_feat_h3": "지금 마테온으로 할 수 있는 일",
@@ -608,14 +670,14 @@
     "matheon_ai_h3": "AI 연결",
     "matheon_ai_p": "클라우드 AI는 API 키가 필요합니다. <strong>Ollama</strong> 로컬 AI도 지원합니다. Full 설치 파일과 같은 폴더에 <code>OllamaSetup.exe</code>를 두면 설치 중 Ollama를 선택할 수 있습니다.",
     "goto_dl_matheon": "마테온 다운로드로 이동",
-    "dl_matheon_h3": "마테온 4.5.0 (Windows)",
+    "dl_matheon_h3": "마테온 4.7.0 (Windows)",
     "dl_matheon_lead": "전체 설치 파일을 받습니다. Ollama 로컬 AI를 쓰려면 <code>OllamaSetup.exe</code>도 <strong>같은 폴더</strong>에 받은 뒤 <code>Matheon_Setup_Full.exe</code>를 실행하십시오.",
-    "dl_matheon_btn": "마테온 4.5.0 Full 다운로드 — Matheon_Setup_Full.exe, 약 1.49GB",
+    "dl_matheon_btn": "마테온 4.7.0 Full 다운로드 — Matheon_Setup_Full.exe, 약 1.49GB",
     "dl_matheon_file_h3": "마테온 파일 정보",
     "dl_matheon_file_items": [
       "Matheon_Setup_Full.exe — 전체 프로그램 설치(필수).",
       "OllamaSetup.exe — 선택 로컬 AI(같은 폴더).",
-      "버전 4.5.0. Windows 10 이상, 64비트.",
+      "버전 4.7.0. Windows 10 이상, 64비트.",
       "The Dabom Project · dabom.org 공식 배포."
     ],
     "dl_matheon_need_h3": "마테온에 필요한 것",
@@ -783,7 +845,69 @@
       "화면 낭독기와 키보드. 마우스는 없어도 됩니다.",
       "메일을 받고 보낼 인터넷 연결, 그리고 쓰는 메일 서비스의 계정."
     ],
-    "dl_dbmail_warn": "새 설치 파일을 처음 실행하면 Windows가 보안 경고를 보여 줄 수 있습니다. 이 파일은 dabom.org에 올린 디비메일 공식 배포본입니다."
+    "dl_dbmail_warn": "새 설치 파일을 처음 실행하면 Windows가 보안 경고를 보여 줄 수 있습니다. 이 파일은 dabom.org에 올린 디비메일 공식 배포본입니다.",
+    "nav_dbplayer": "디비플레이어",
+    "dbplayer_h2": "디비플레이어(DBPlayer)를 소개합니다",
+    "dbplayer_lead": "디비플레이어는 최신 음향 기술을 담은 윈도우용 전문 음악 플레이어입니다. 화면을 보지 않고도 키보드와 스크린리더만으로 처음부터 끝까지 쓸 수 있습니다. 다봄 프로젝트가 만들었으며 무료입니다.",
+    "dbplayer_sections": [
+      [
+        "좋은 소리로 듣습니다",
+        [
+          "음원에 담긴 소리를 손대지 않고 DAC까지 보낼 수 있습니다. WASAPI 배타적 모드와 ASIO를 지원하고, 윈도우의 소리를 함께 쓰는 WASAPI 공유 모드도 고를 수 있습니다.",
+          "FLAC, WAV, AIFF, ALAC, APE, WavPack 같은 무손실 음원과 MP3, AAC, OGG, Opus, WMA를 재생합니다. DSD 음원(DSF, DFF)과 SACD ISO도 재생하며, DST로 압축된 SACD도 풀어서 들려줍니다. DSD는 DAC에 맞추어 네이티브, DoP, PCM 변환 가운데서 고릅니다. CUE가 있는 통짜 음원은 곡별로 나누어 보여 줍니다."
+        ]
+      ],
+      [
+        "스크린리더에 맞게 만들었습니다",
+        [
+          "모든 기능을 키보드로 씁니다. 윈도우의 기본 메뉴, 목록, 대화상자를 써서 스크린리더가 자연스럽게 읽고, 필요한 상황은 프로그램이 말로 알려 줍니다.",
+          "길을 잃지 않도록 도움말을 세 가지로 준비했습니다. F1은 전체 설명서, Alt+F1은 지금 있는 곳에서 할 수 있는 일, Ctrl+F1은 누르는 키의 설명입니다."
+        ]
+      ],
+      [
+        "음악 자료실을 체계적으로 만듭니다",
+        [
+          "음악 폴더를 등록하면 장르, 작곡가, 연주자, 지휘자로 둘러볼 수 있습니다. 고전음악은 갈래를 나누어 보여 주고, 수십만 곡의 자료도 다룹니다.",
+          "한글 이름과 첫 자음만으로도 찾을 수 있고, 여러 조건을 걸어 자세히 찾을 수 있습니다. 즐겨찾기, 별점, 곡 속의 자리를 표시하는 스탬프로 나만의 목록을 만듭니다. 권장 분류 체계에 따라 폴더를 정리하면 더 정확하게 나뉩니다.",
+          "음반과 곡의 정보 고치기, 깨진 글자 복구, 중복 곡 검사, 자료실 백업도 할 수 있습니다. 등록하고 찾고 듣는 일은 음원 파일을 바꾸지 않습니다."
+        ]
+      ],
+      [
+        "주요 기능",
+        [
+          "소리 다듬기: 룸 튜닝, 10밴드와 31밴드 이퀄라이저, 파라메트릭 이퀄라이저, 콘볼루션, 장르별 EQ, ReplayGain, 업샘플링, PCM을 DSD로 변환하기를 갖추었습니다. 룸 튜닝은 마이크로 방의 울림을 재어 웅웅거리는 저음을 낮춥니다. 원음과 효과를 바로 비교해 들을 수 있고, 효과를 모두 끄면 소리를 바꾸지 않습니다.",
+          "재생: 곡 사이가 끊기지 않는 갭리스 재생, 반복과 무작위 재생, A-B 구간 반복, 예약 재생, 슬립 타이머, 전역 단축키를 지원합니다.",
+          "네트워크: UPnP 네트워크 렌더러로 소리를 보낼 수 있고, 디비플레이어를 렌더러로 쓸 수도 있습니다. DLNA 서버의 음악도 들을 수 있습니다.",
+          "관리와 변환: 음원 형식 바꾸기, 폴더 통째 변환, CUE 파일 나누기, 음악 CD 리핑을 할 수 있습니다."
+        ]
+      ],
+      [
+        "그 밖의 특징",
+        [
+          "탐색기에서 폴더의 팝업 메뉴로 바로 재생할 수 있습니다.",
+          "YouTube의 음악을 찾아 들을 수 있습니다. 듣기만 하며 파일로 저장하지 않습니다.",
+          "원하시면 AI에게 음반을 추천받을 수 있습니다. 이 기능에는 AI 설정이 필요합니다.",
+          "한국어, 영어, 스페인어, 프랑스어, 독일어, 일본어, 중국어, 러시아어, 아랍어의 아홉 언어를 지원합니다.",
+          "윈도우 10과 11의 64비트에서 쓸 수 있습니다. .NET을 따로 설치할 필요가 없습니다."
+        ]
+      ]
+    ],
+    "goto_dl_dbplayer": "디비플레이어 다운로드로 가기",
+    "dl_dbplayer_h3": "디비플레이어 1.0.0",
+    "dl_dbplayer_lead": "아래 설치 파일을 받습니다. 내 계정 폴더에 설치되므로 관리자 권한이 필요 없습니다.",
+    "dl_dbplayer_btn": "디비플레이어 1.0.0 받기 — DBPlayer_Setup.exe, 약 55MB",
+    "dl_dbplayer_file_h3": "디비플레이어 파일 정보",
+    "dl_dbplayer_file_items": [
+      "DBPlayer_Setup.exe — 프로그램과 필요한 구성 요소가 모두 들어 있습니다. 따로 설치할 것이 없습니다.",
+      "1.0.0판. Windows 10 이상, 64비트.",
+      "다봄 프로젝트 공식 배포본 · dabom.org."
+    ],
+    "dl_dbplayer_need_h3": "디비플레이어를 쓰려면",
+    "dl_dbplayer_need_items": [
+      "키보드와, 쓰시는 경우 스크린리더. 마우스는 없어도 됩니다.",
+      "YouTube 같은 온라인 기능에만 인터넷 연결이 필요합니다."
+    ],
+    "dl_dbplayer_warn": "새 설치 파일을 처음 실행하면 Windows가 보안 경고를 보여 줄 수 있습니다. 이 파일은 dabom.org에 올린 디비플레이어 공식 배포본입니다."
   },
   "de": {
     "title": "Dabom | KI-Alltagsassistent für blinde und sehbehinderte Menschen — Dabom.org",
@@ -801,7 +925,7 @@
     "tagline": "KI-Werkzeuge, die blinden und sehbehinderten Menschen helfen, Computer und die Welt um sie herum zu nutzen.",
     "about_h2": "Über diese Website",
     "about_lead": "Dabom.org ist die Heimat von <strong>The Dabom Project</strong>. Unser Ziel: blinden und sehbehinderten Menschen weltweit Computer und KI nutzbar zu machen.",
-    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.3.2 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.5.0 (Lernen und Forschung), <strong>Sonada</strong> 1.7.3 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.3.3 (Videoschnitt per Tastatur), <strong>DBCast</strong> 3.7 (Internetradio, TV und Podcasts) und <strong>Danol</strong> 1.4.2 (barrierefreie Spiele). Für Mails gibt es <strong>DBMail</strong> 2.4.2 (Mail per Tastatur).",
+    "about_p1": "Das Hauptprogramm hier ist <strong>Dabom</strong> 3.3.2 — ein KI-gestützter Windows-Alltagsassistent. Dazu gibt es <strong>Matheon</strong> 4.7.0 (Lernen und Forschung), <strong>Sonada</strong> 1.7.3 (Tastatur, Musik und Noteneingabe), <strong>Vidiana</strong> 1.3.3 (Videoschnitt per Tastatur), <strong>DBCast</strong> 3.7 (Internetradio, TV und Podcasts) und <strong>Danol</strong> 1.4.2 (barrierefreie Spiele). Für Mails gibt es <strong>DBMail</strong> 2.4.2 (Mail per Tastatur). Außerdem gibt es den Musikplayer <strong>DBPlayer</strong> 1.0.0.",
     "about_p2": "Diese Seite gibt es in neun Sprachen. Nutzen Sie die Sprachliste oben. Ihre Wahl wird auf diesem Computer gespeichert. Ist die Computersprache keine der neun, öffnet die Seite auf Englisch, damit Sie eine Sprache wählen können.",
     "danol_h2": "Danol",
     "danol_intro": "Danol ist für Menschen mit Screenreader oder für alle, die per Klang und Tastatur spielen möchten. Menüs, Züge und Ergebnisse werden vorgelesen. Soundeffekte markieren wichtige Momente. Nirgendwo braucht man eine Maus. Mit Esc kehren Sie aus jedem Spiel zur Liste zurück.",
@@ -1002,14 +1126,14 @@
     "matheon_ai_h3": "AI connection",
     "matheon_ai_p": "Cloud AI needs an API key. <strong>Ollama</strong> local AI is also supported. Place <code>OllamaSetup.exe</code> next to the Full installer to offer Ollama during setup.",
     "goto_dl_matheon": "Go to the Matheon download",
-    "dl_matheon_h3": "Matheon 4.5.0 for Windows",
+    "dl_matheon_h3": "Matheon 4.7.0 for Windows",
     "dl_matheon_lead": "Download the full installer. For local AI with Ollama, also download <code>OllamaSetup.exe</code> into the <strong>same folder</strong>, then run <code>Matheon_Setup_Full.exe</code>.",
-    "dl_matheon_btn": "Download Matheon 4.5.0 Full — Matheon_Setup_Full.exe, about 1.49 GB",
+    "dl_matheon_btn": "Download Matheon 4.7.0 Full — Matheon_Setup_Full.exe, about 1.49 GB",
     "dl_matheon_file_h3": "Matheon file details",
     "dl_matheon_file_items": [
       "Matheon_Setup_Full.exe — full program install (required).",
       "OllamaSetup.exe — optional local AI (same folder).",
-      "Version 4.5.0. Windows 10 or later, 64-bit.",
+      "Version 4.7.0. Windows 10 or later, 64-bit.",
       "Published by The Dabom Project on dabom.org."
     ],
     "dl_matheon_need_h3": "What you need for Matheon",
@@ -1177,6 +1301,68 @@
       "Einen Screenreader und eine Tastatur. Eine Maus ist nicht nötig.",
       "Eine Internetverbindung zum Senden und Empfangen von Mails sowie ein Konto bei Ihrem Maildienst."
     ],
-    "dl_dbmail_warn": "Beim ersten Start eines neuen Installationsprogramms zeigt Windows möglicherweise eine Sicherheitswarnung. Diese Datei ist das offizielle DBMail-Paket auf dabom.org."
+    "dl_dbmail_warn": "Beim ersten Start eines neuen Installationsprogramms zeigt Windows möglicherweise eine Sicherheitswarnung. Diese Datei ist das offizielle DBMail-Paket auf dabom.org.",
+    "nav_dbplayer": "DBPlayer",
+    "dbplayer_h2": "DBPlayer stellt sich vor",
+    "dbplayer_lead": "DBPlayer ist ein professioneller Musikplayer für Windows mit aktueller Audiotechnik. Er lässt sich von Anfang bis Ende nur mit Tastatur und Screenreader bedienen, ohne auf den Bildschirm zu sehen. Er stammt von The Dabom Project und ist kostenlos.",
+    "dbplayer_sections": [
+      [
+        "Mit gutem Klang hören",
+        [
+          "Er kann den Klang Ihrer Dateien unverändert an den DAC senden. Unterstützt werden der exklusive WASAPI-Modus und ASIO; wählbar ist auch der gemeinsame WASAPI-Modus, der das Gerät mit anderen Windows-Klängen teilt.",
+          "Er spielt verlustfreie Formate wie FLAC, WAV, AIFF, ALAC, APE und WavPack sowie MP3, AAC, OGG, Opus und WMA. Auch DSD (DSF, DFF) und SACD-ISO werden abgespielt; DST-komprimierte SACDs werden beim Abspielen entpackt. Je nach DAC läuft DSD nativ, als DoP oder in PCM umgewandelt. Alben in einer Datei mit CUE-Blatt erscheinen Titel für Titel."
+        ]
+      ],
+      [
+        "Für Screenreader gemacht",
+        [
+          "Alle Funktionen lassen sich über die Tastatur bedienen. Verwendet werden die Standardmenüs, -listen und -dialoge von Windows, die der Screenreader natürlich vorliest, und das Programm sagt in Worten, was man wissen muss.",
+          "Damit man sich nicht verirrt, gibt es drei Arten von Hilfe: F1 öffnet das ganze Handbuch, Alt+F1 sagt, was man an der aktuellen Stelle tun kann, und Ctrl+F1 erklärt die gedrückten Tasten."
+        ]
+      ],
+      [
+        "Eine geordnete Musikbibliothek aufbauen",
+        [
+          "Registrieren Sie Ihre Musikordner und stöbern Sie nach Genre, Komponist, Interpret und Dirigent. Klassische Musik ist in Gattungen gegliedert, und auch Bibliotheken mit Hunderttausenden Titeln werden bewältigt.",
+          "Sie können nach Namen suchen und mit mehreren Bedingungen eingrenzen. Mit Favoriten, Sternen und Marken an Stellen innerhalb eines Titels erstellen Sie eigene Listen. Ordnen Sie Ihre Ordner nach dem empfohlenen Schema, wird die Einteilung noch genauer.",
+          "Außerdem lassen sich Album- und Titelangaben bearbeiten, zerstörte Zeichen reparieren, doppelte Titel finden und die Bibliothek sichern. Registrieren, Suchen und Hören ändern Ihre Audiodateien nicht."
+        ]
+      ],
+      [
+        "Wichtige Funktionen",
+        [
+          "Klang: Raumanpassung, 10- und 31-Band-Equalizer, parametrischer Equalizer, Faltung, Equalizer nach Genre, ReplayGain, Upsampling und Umwandlung von PCM in DSD. Die Raumanpassung misst den Raum mit einem Mikrofon und senkt dröhnende Bässe. Original und bearbeiteter Klang lassen sich sofort vergleichen; ohne Effekte bleibt der Klang unverändert.",
+          "Wiedergabe: lückenlos, Wiederholung und Zufall, A-B-Schleife, zeitgesteuerte Wiedergabe, Einschlaftimer und globale Tastenkürzel.",
+          "Netzwerk: Ton an einen UPnP-Netzwerkrenderer senden oder DBPlayer als Renderer verwenden. Auch Musik von einem DLNA-Server lässt sich hören.",
+          "Verwaltung und Umwandlung: Audioformate und ganze Ordner umwandeln, Dateien nach CUE-Blatt teilen und Musik-CDs einlesen."
+        ]
+      ],
+      [
+        "Außerdem",
+        [
+          "Einen Ordner direkt aus seinem Kontextmenü im Explorer abspielen.",
+          "Musik auf YouTube suchen und hören. Nur zum Hören; nichts wird als Datei gespeichert.",
+          "Auf Wunsch empfiehlt eine KI Alben. Dafür muss die KI eingerichtet sein.",
+          "Neun Sprachen: Koreanisch, Englisch, Spanisch, Französisch, Deutsch, Japanisch, Chinesisch, Russisch und Arabisch.",
+          "Für Windows 10 und 11 mit 64 Bit. .NET muss nicht separat installiert werden."
+        ]
+      ]
+    ],
+    "goto_dl_dbplayer": "Zum DBPlayer-Download",
+    "dl_dbplayer_h3": "DBPlayer 1.0.0 für Windows",
+    "dl_dbplayer_lead": "Laden Sie das Installationsprogramm unten. Es installiert in Ihren Benutzerordner; Administratorrechte sind nicht nötig.",
+    "dl_dbplayer_btn": "DBPlayer 1.0.0 herunterladen — DBPlayer_Setup.exe, etwa 55 MB",
+    "dl_dbplayer_file_h3": "Angaben zur DBPlayer-Datei",
+    "dl_dbplayer_file_items": [
+      "DBPlayer_Setup.exe — enthält das Programm und alle nötigen Bestandteile. Sonst ist nichts zu installieren.",
+      "Version 1.0.0. Windows 10 oder neuer, 64 Bit.",
+      "Offizielle Ausgabe von The Dabom Project · dabom.org."
+    ],
+    "dl_dbplayer_need_h3": "Was Sie für DBPlayer brauchen",
+    "dl_dbplayer_need_items": [
+      "Eine Tastatur und gegebenenfalls einen Screenreader. Eine Maus ist nicht nötig.",
+      "Eine Internetverbindung nur für Online-Funktionen wie YouTube."
+    ],
+    "dl_dbplayer_warn": "Windows kann beim ersten Start eines neuen Installationsprogramms eine Sicherheitswarnung anzeigen. Diese Datei ist die offizielle, auf dabom.org veröffentlichte Ausgabe von DBPlayer."
   }
 }
