@@ -15,7 +15,7 @@
     "tagline": "Herramientas de IA que ayudan a personas ciegas o con baja visión a usar el ordenador y a entender el mundo que les rodea.",
     "about_h2": "Acerca de este sitio",
     "about_lead": "Dabom.org es el hogar de <strong>The Dabom Project</strong>. Nuestro objetivo es que las personas ciegas o con baja visión de todo el mundo se beneficien de los ordenadores y de la IA.",
-    "about_p1": "El programa principal es <strong>Dabom</strong> 3.3.2, un asistente cotidiano para Windows con IA. También puede descargar <strong>Matheon</strong> 4.7.0 (estudio e investigación), <strong>Sonada</strong> 1.7.3 (música con teclado y partitura), <strong>Vidiana</strong> 1.3.3 (edición de vídeo con teclado), <strong>DBCast</strong> 3.7 (radio por internet, TV y pódcast) y <strong>Danol</strong> 1.4.2 (juegos accesibles). Para el correo, use <strong>DBMail</strong> 2.4.2 (correo con el teclado). También puede descargar el reproductor de música <strong>DBPlayer</strong> 1.0.3.",
+    "about_p1": "El programa principal es <strong>Dabom</strong> 3.3.2, un asistente cotidiano para Windows con IA. También puede descargar <strong>Matheon</strong> 4.7.0 (estudio e investigación), <strong>Sonada</strong> 1.7.3 (música con teclado y partitura), <strong>Vidiana</strong> 1.3.3 (edición de vídeo con teclado), <strong>DBCast</strong> 3.7 (radio por internet, TV y pódcast) y <strong>Danol</strong> 1.4.2 (juegos accesibles). Para el correo, use <strong>DBMail</strong> 2.4.2 (correo con el teclado). También puede descargar el reproductor de música <strong>DBPlayer</strong> 1.1.0.",
     "about_p2": "Esta página está en nueve idiomas. Use la lista de idiomas arriba. Su elección se recuerda en este equipo. Si el idioma del equipo no es uno de los nueve, la página se abre en inglés para que pueda elegir.",
     "danol_h2": "Danol",
     "danol_intro": "Danol es para quienes usan un lector de pantalla o prefieren jugar con sonido y teclado. Los menús, los movimientos y los resultados se leen en voz alta. Los efectos de sonido marcan momentos importantes. No hay ningún lugar que requiera el ratón. Desde cualquier juego, Esc le devuelve a la lista de juegos.",
@@ -426,19 +426,20 @@
           "Reproduzca una carpeta directamente desde su menú emergente en el Explorador de archivos.",
           "Busque y escuche música en YouTube. Solo para escuchar; no guarda archivos.",
           "Si lo desea, pida a una IA que le recomiende álbumes. Requiere configurar la IA.",
+          "Diccionario de búsqueda: registre sus propias palabras, en cualquier idioma, para encontrar álbumes y pistas, y exporte o importe la lista como texto.",
           "Nueve idiomas: coreano, inglés, español, francés, alemán, japonés, chino, ruso y árabe.",
           "Para Windows 10 y 11 de 64 bits. No hace falta instalar .NET por separado."
         ]
       ]
     ],
     "goto_dl_dbplayer": "Ir a la descarga de DBPlayer",
-    "dl_dbplayer_h3": "DBPlayer 1.0.3 para Windows",
+    "dl_dbplayer_h3": "DBPlayer 1.1.0 para Windows",
     "dl_dbplayer_lead": "Descargue el instalador de abajo. Se instala en la carpeta de su cuenta, así que no hacen falta permisos de administrador.",
-    "dl_dbplayer_btn": "Descargar DBPlayer 1.0.3 — DBPlayer_Setup.exe, unos 55 MB",
+    "dl_dbplayer_btn": "Descargar DBPlayer 1.1.0 — DBPlayer_Setup.exe, unos 55 MB",
     "dl_dbplayer_file_h3": "Información del archivo de DBPlayer",
     "dl_dbplayer_file_items": [
       "DBPlayer_Setup.exe: incluye el programa y todos los componentes necesarios. No hay que instalar nada más.",
-      "Versión 1.0.3. Windows 10 o posterior, 64 bits.",
+      "Versión 1.1.0. Windows 10 o posterior, 64 bits.",
       "Distribución oficial de The Dabom Project · dabom.org."
     ],
     "dl_dbplayer_need_h3": "Qué necesita para DBPlayer",
@@ -464,7 +465,7 @@
     "tagline": "Des outils d’IA qui aident les personnes aveugles ou malvoyantes à utiliser l’ordinateur et à comprendre le monde autour d’elles.",
     "about_h2": "À propos de ce site",
     "about_lead": "Dabom.org est le foyer de <strong>The Dabom Project</strong>. Notre but est d’aider les personnes aveugles ou malvoyantes partout à tirer parti des ordinateurs et de l’IA.",
-    "about_p1": "Le programme principal est <strong>Dabom</strong> 3.3.2, assistant quotidien pour Windows avec IA. Vous pouvez aussi obtenir <strong>Matheon</strong> 4.7.0 (apprentissage et recherche), <strong>Sonada</strong> 1.7.3 (musique au clavier et partition), <strong>Vidiana</strong> 1.3.3 (montage vidéo au clavier), <strong>DBCast</strong> 3.7 (radio Internet, télévision et podcasts) et <strong>Danol</strong> 1.4.2 (jeux accessibles). Pour le courrier, utilisez <strong>DBMail</strong> 2.4.2 (messagerie au clavier). Vous pouvez aussi télécharger le lecteur de musique <strong>DBPlayer</strong> 1.0.3.",
+    "about_p1": "Le programme principal est <strong>Dabom</strong> 3.3.2, assistant quotidien pour Windows avec IA. Vous pouvez aussi obtenir <strong>Matheon</strong> 4.7.0 (apprentissage et recherche), <strong>Sonada</strong> 1.7.3 (musique au clavier et partition), <strong>Vidiana</strong> 1.3.3 (montage vidéo au clavier), <strong>DBCast</strong> 3.7 (radio Internet, télévision et podcasts) et <strong>Danol</strong> 1.4.2 (jeux accessibles). Pour le courrier, utilisez <strong>DBMail</strong> 2.4.2 (messagerie au clavier). Vous pouvez aussi télécharger le lecteur de musique <strong>DBPlayer</strong> 1.1.0.",
     "about_p2": "Cette page existe en neuf langues. Utilisez la liste des langues en haut. Votre choix est mémorisé sur cet ordinateur. Si la langue de l’ordinateur n’est pas l’une des neuf, la page s’ouvre en anglais pour que vous puissiez choisir.",
     "danol_h2": "Danol",
     "danol_intro": "Danol s’adresse aux personnes qui utilisent un lecteur d’écran ou qui préfèrent jouer au son et au clavier. Les menus, les coups et les résultats sont lus à voix haute. Des effets sonores marquent les moments importants. Nulle part une souris n’est nécessaire. Dans n’importe quel jeu, Échap vous ramène à la liste des jeux.",
@@ -875,19 +876,20 @@
           "Lisez un dossier directement depuis son menu contextuel dans l’Explorateur de fichiers.",
           "Cherchez et écoutez de la musique sur YouTube. Écoute seulement, rien n’est enregistré dans des fichiers.",
           "Si vous le souhaitez, demandez à une IA de vous recommander des albums. Cela demande de configurer l’IA.",
+          "Dictionnaire de recherche : enregistrez vos propres mots, dans toute langue, pour trouver albums et pistes, et exportez ou importez la liste en texte.",
           "Neuf langues : coréen, anglais, espagnol, français, allemand, japonais, chinois, russe et arabe.",
           "Pour Windows 10 et 11 64 bits. Inutile d’installer .NET séparément."
         ]
       ]
     ],
     "goto_dl_dbplayer": "Aller au téléchargement de DBPlayer",
-    "dl_dbplayer_h3": "DBPlayer 1.0.3 pour Windows",
+    "dl_dbplayer_h3": "DBPlayer 1.1.0 pour Windows",
     "dl_dbplayer_lead": "Téléchargez l’installateur ci-dessous. Il s’installe dans le dossier de votre compte, sans droits d’administrateur.",
-    "dl_dbplayer_btn": "Télécharger DBPlayer 1.0.3 — DBPlayer_Setup.exe, environ 55 Mo",
+    "dl_dbplayer_btn": "Télécharger DBPlayer 1.1.0 — DBPlayer_Setup.exe, environ 55 Mo",
     "dl_dbplayer_file_h3": "Informations sur le fichier DBPlayer",
     "dl_dbplayer_file_items": [
       "DBPlayer_Setup.exe : contient le programme et tous les composants nécessaires. Rien d’autre à installer.",
-      "Version 1.0.3. Windows 10 ou ultérieur, 64 bits.",
+      "Version 1.1.0. Windows 10 ou ultérieur, 64 bits.",
       "Distribution officielle de The Dabom Project · dabom.org."
     ],
     "dl_dbplayer_need_h3": "Ce qu’il faut pour DBPlayer",
@@ -913,7 +915,7 @@
     "tagline": "視覚障害者がコンピュータと AI で周囲の世界をよりよく使うためのツール。",
     "about_h2": "このサイトについて",
     "about_lead": "Dabom.org は <strong>The Dabom Project</strong> のホームです。視覚障害者がコンピュータと AI の助けで日常と情報に近づけるようにすることが目的です。",
-    "about_p1": "主なプログラムは <strong>ダボム</strong> 3.3.2、AI の Windows 生活支援です。<strong>マテオン</strong> 4.7.0（学習・研究）、<strong>ソナダ</strong> 1.7.3（キーボードでの作曲・録音）、<strong>ビディアナ</strong> 1.3.3（キーボードでの映像編集）、<strong>ディービーキャスト</strong> 3.7（インターネットラジオ・テレビ・ポッドキャスト）、<strong>ダノル</strong> 1.4.2（アクセシブルなゲーム）も受け取れます。 メールは <strong>DBMail</strong> 2.4.2 (キーボードで使うメール) で読み書きできます。 音楽プレーヤー <strong>DBPlayer</strong> 1.0.3 もダウンロードできます。",
+    "about_p1": "主なプログラムは <strong>ダボム</strong> 3.3.2、AI の Windows 生活支援です。<strong>マテオン</strong> 4.7.0（学習・研究）、<strong>ソナダ</strong> 1.7.3（キーボードでの作曲・録音）、<strong>ビディアナ</strong> 1.3.3（キーボードでの映像編集）、<strong>ディービーキャスト</strong> 3.7（インターネットラジオ・テレビ・ポッドキャスト）、<strong>ダノル</strong> 1.4.2（アクセシブルなゲーム）も受け取れます。 メールは <strong>DBMail</strong> 2.4.2 (キーボードで使うメール) で読み書きできます。 音楽プレーヤー <strong>DBPlayer</strong> 1.1.0 もダウンロードできます。",
     "about_p2": "このページは九つの言語で用意されています。上の言語一覧を使ってください。選んだ言語はこのコンピュータに記憶されます。コンピュータの言語が九つに含まれない場合は英語で開き、言語を選べます。",
     "danol_h2": "Danol",
     "danol_intro": "Danolはスクリーンリーダーを使う方や、音とキーボードで遊びたい方のためのプログラムです。メニュー、手、結果が読み上げられます。効果音で重要な場面を示します。マウスが必要な場所はありません。どのゲームからも Esc でゲーム一覧に戻れます。",
@@ -1323,19 +1325,20 @@
           "エクスプローラーのフォルダーのポップアップメニューから、そのまま再生できます。",
           "YouTube の音楽を探して聴けます。聴くだけで、ファイルには保存しません。",
           "希望すれば AI にアルバムを推薦してもらえます。AI の設定が必要です。",
+          "検索辞書: どの言語でも自分の言葉を登録してアルバムや曲を探し、一覧をテキストで書き出したり読み込んだりできます。",
           "韓国語、英語、スペイン語、フランス語、ドイツ語、日本語、中国語、ロシア語、アラビア語の九言語に対応します。",
           "64 ビット版の Windows 10 と 11 で使えます。.NET を別に入れる必要はありません。"
         ]
       ]
     ],
     "goto_dl_dbplayer": "DBPlayer のダウンロードへ",
-    "dl_dbplayer_h3": "Windows 用 DBPlayer 1.0.3",
+    "dl_dbplayer_h3": "Windows 用 DBPlayer 1.1.0",
     "dl_dbplayer_lead": "下のインストーラーをダウンロードしてください。ご自分のアカウントのフォルダーに入るので、管理者権限は必要ありません。",
-    "dl_dbplayer_btn": "DBPlayer 1.0.3 をダウンロード — DBPlayer_Setup.exe、約 55MB",
+    "dl_dbplayer_btn": "DBPlayer 1.1.0 をダウンロード — DBPlayer_Setup.exe、約 55MB",
     "dl_dbplayer_file_h3": "DBPlayer のファイル情報",
     "dl_dbplayer_file_items": [
       "DBPlayer_Setup.exe — プログラムと必要な部品がすべて入っています。ほかに入れるものはありません。",
-      "バージョン 1.0.3。Windows 10 以降、64 ビット。",
+      "バージョン 1.1.0。Windows 10 以降、64 ビット。",
       "The Dabom Project の公式配布版 · dabom.org。"
     ],
     "dl_dbplayer_need_h3": "DBPlayer に必要なもの",
@@ -1361,7 +1364,7 @@
     "tagline": "ИИ-инструменты, которые помогают слепым и слабовидящим пользоваться компьютером и понимать окружающий мир.",
     "about_h2": "Об этом сайте",
     "about_lead": "Dabom.org — дом <strong>The Dabom Project</strong>. Наша цель — помочь слепым и слабовидящим по всему миру пользоваться компьютерами и ИИ.",
-    "about_p1": "Основная программа — <strong>Dabom</strong> 3.3.2, помощник на Windows с ИИ. Также можно получить <strong>Matheon</strong> 4.7.0 (учёба и исследования), <strong>Sonada</strong> 1.7.3 (музыка с клавиатуры и партитура), <strong>Vidiana</strong> 1.3.3 (монтаж видео с клавиатуры), <strong>DBCast</strong> 3.7 (интернет-радио, ТВ и подкасты) и <strong>Danol</strong> 1.4.2 (доступные игры). Для почты есть <strong>DBMail</strong> 2.4.2 (почта с клавиатуры). Также можно скачать музыкальный проигрыватель <strong>DBPlayer</strong> 1.0.3.",
+    "about_p1": "Основная программа — <strong>Dabom</strong> 3.3.2, помощник на Windows с ИИ. Также можно получить <strong>Matheon</strong> 4.7.0 (учёба и исследования), <strong>Sonada</strong> 1.7.3 (музыка с клавиатуры и партитура), <strong>Vidiana</strong> 1.3.3 (монтаж видео с клавиатуры), <strong>DBCast</strong> 3.7 (интернет-радио, ТВ и подкасты) и <strong>Danol</strong> 1.4.2 (доступные игры). Для почты есть <strong>DBMail</strong> 2.4.2 (почта с клавиатуры). Также можно скачать музыкальный проигрыватель <strong>DBPlayer</strong> 1.1.0.",
     "about_p2": "Эта страница доступна на девяти языках. Используйте список языков сверху. Выбор запоминается на этом компьютере. Если язык системы не из девяти, страница откроется на английском, чтобы вы могли выбрать язык.",
     "danol_h2": "Danol",
     "danol_intro": "Danol для тех, кто пользуется скринридером или предпочитает играть на слух и с клавиатуры. Меню, ходы и результаты озвучиваются. Звуковые эффекты отмечают важные моменты. Нигде не нужна мышь. Из любой игры Esc возвращает к списку игр.",
@@ -1772,19 +1775,20 @@
           "Воспроизведение папки прямо из её контекстного меню в Проводнике.",
           "Поиск и прослушивание музыки на YouTube. Только прослушивание, в файлы ничего не сохраняется.",
           "При желании ИИ посоветует альбомы. Для этого нужно настроить ИИ.",
+          "Словарь поиска: добавляйте свои слова на любом языке, чтобы находить альбомы и треки, и выгружайте или загружайте список в виде текста.",
           "Девять языков: корейский, английский, испанский, французский, немецкий, японский, китайский, русский и арабский.",
           "Для 64-разрядных Windows 10 и 11. Отдельно устанавливать .NET не нужно."
         ]
       ]
     ],
     "goto_dl_dbplayer": "Перейти к загрузке DBPlayer",
-    "dl_dbplayer_h3": "DBPlayer 1.0.3 для Windows",
+    "dl_dbplayer_h3": "DBPlayer 1.1.0 для Windows",
     "dl_dbplayer_lead": "Скачайте установщик ниже. Программа ставится в папку вашей учётной записи, права администратора не нужны.",
-    "dl_dbplayer_btn": "Скачать DBPlayer 1.0.3 — DBPlayer_Setup.exe, около 55 МБ",
+    "dl_dbplayer_btn": "Скачать DBPlayer 1.1.0 — DBPlayer_Setup.exe, около 55 МБ",
     "dl_dbplayer_file_h3": "Сведения о файле DBPlayer",
     "dl_dbplayer_file_items": [
       "DBPlayer_Setup.exe — содержит программу и все нужные компоненты. Больше ничего устанавливать не надо.",
-      "Версия 1.0.3. Windows 10 или новее, 64 бита.",
+      "Версия 1.1.0. Windows 10 или новее, 64 бита.",
       "Официальный выпуск The Dabom Project · dabom.org."
     ],
     "dl_dbplayer_need_h3": "Что нужно для DBPlayer",
@@ -1810,7 +1814,7 @@
     "tagline": "帮助盲人与低视力用户用电脑理解周围世界的 AI 工具。",
     "about_h2": "关于本网站",
     "about_lead": "Dabom.org 是 <strong>The Dabom Project</strong> 的主页。我们的目标是帮助各地盲人与低视力用户从电脑和 AI 中受益。",
-    "about_p1": "这里的主要程序是 <strong>达沃姆</strong> 3.3.2，基于 AI 的 Windows 生活助手。还可以下载 <strong>玛特恩</strong> 4.7.0（学习与研究）、<strong>索纳达</strong> 1.7.3（键盘作曲与录音）、<strong>维迪亚娜</strong> 1.3.3（键盘视频编辑）、<strong>DBCast</strong> 3.7（网络广播、电视与播客），以及无障碍游戏合集 <strong>达诺</strong> 1.4.2。 收发邮件可以用 <strong>DBMail</strong> 2.4.2（键盘邮件程序）。 还可以下载音乐播放器 <strong>DBPlayer</strong> 1.0.3。",
+    "about_p1": "这里的主要程序是 <strong>达沃姆</strong> 3.3.2，基于 AI 的 Windows 生活助手。还可以下载 <strong>玛特恩</strong> 4.7.0（学习与研究）、<strong>索纳达</strong> 1.7.3（键盘作曲与录音）、<strong>维迪亚娜</strong> 1.3.3（键盘视频编辑）、<strong>DBCast</strong> 3.7（网络广播、电视与播客），以及无障碍游戏合集 <strong>达诺</strong> 1.4.2。 收发邮件可以用 <strong>DBMail</strong> 2.4.2（键盘邮件程序）。 还可以下载音乐播放器 <strong>DBPlayer</strong> 1.1.0。",
     "about_p2": "本页提供九种语言。请使用上方语言列表。您的选择会保存在本机。若电脑语言不在九种之中，页面会以英语打开，便于您选择。",
     "danol_h2": "Danol",
     "danol_intro": "Danol 面向使用屏幕阅读器的用户，或更喜欢用声音和键盘游玩的人。菜单、走子和结果都会朗读。音效标示重要时刻。没有任何地方需要鼠标。在任何游戏中按 Esc 可返回游戏列表。",
@@ -2220,19 +2224,20 @@
           "在文件资源管理器中用文件夹的右键菜单直接播放。",
           "可搜索并收听 YouTube 上的音乐。仅供收听，不保存为文件。",
           "如有需要，可请 AI 推荐专辑。此功能需要设置 AI。",
+          "搜索词典：可用任何语言登记自己的词语来查找专辑和曲目，并将词表导出或导入为文本。",
           "支持韩语、英语、西班牙语、法语、德语、日语、中文、俄语、阿拉伯语九种语言。",
           "适用于 64 位 Windows 10 和 11。无需另外安装 .NET。"
         ]
       ]
     ],
     "goto_dl_dbplayer": "前往 DBPlayer 下载",
-    "dl_dbplayer_h3": "DBPlayer 1.0.3（Windows）",
+    "dl_dbplayer_h3": "DBPlayer 1.1.0（Windows）",
     "dl_dbplayer_lead": "请下载下面的安装文件。它安装在您自己的账户文件夹中，不需要管理员权限。",
-    "dl_dbplayer_btn": "下载 DBPlayer 1.0.3 — DBPlayer_Setup.exe，约 55MB",
+    "dl_dbplayer_btn": "下载 DBPlayer 1.1.0 — DBPlayer_Setup.exe，约 55MB",
     "dl_dbplayer_file_h3": "DBPlayer 文件信息",
     "dl_dbplayer_file_items": [
       "DBPlayer_Setup.exe：包含程序及所需的全部组件，无需另装其他内容。",
-      "版本 1.0.3。Windows 10 或更高版本，64 位。",
+      "版本 1.1.0。Windows 10 或更高版本，64 位。",
       "The Dabom Project 官方发布 · dabom.org。"
     ],
     "dl_dbplayer_need_h3": "使用 DBPlayer 需要",
@@ -2258,7 +2263,7 @@
     "tagline": "أدوات ذكاء اصطناعي تساعد المكفوفين وضعاف البصر على استخدام الحاسوب وفهم العالم من حولهم.",
     "about_h2": "حول هذا الموقع",
     "about_lead": "Dabom.org هو مقر <strong>The Dabom Project</strong>. هدفنا مساعدة المكفوفين وضعاف البصر في كل مكان على الاستفادة من الحواسيب والذكاء الاصطناعي.",
-    "about_p1": "البرنامج الأساسي هنا هو <strong>دابوم</strong> 3.3.2، مساعد يومي لويندوز بالذكاء الاصطناعي. يمكن أيضًا تنزيل <strong>ماتيون</strong> 4.7.0 و<strong>سونادا</strong> 1.7.3 و<strong>فيديانا</strong> 1.3.3 و<strong>DBCast</strong> 3.7 و<strong>دانول</strong> 1.4.2. وللبريد استخدم <strong>DBMail</strong> 2.4.2 (بريد بلوحة المفاتيح). يمكنك أيضا تنزيل مشغل الموسيقى <strong>DBPlayer</strong> 1.0.3.",
+    "about_p1": "البرنامج الأساسي هنا هو <strong>دابوم</strong> 3.3.2، مساعد يومي لويندوز بالذكاء الاصطناعي. يمكن أيضًا تنزيل <strong>ماتيون</strong> 4.7.0 و<strong>سونادا</strong> 1.7.3 و<strong>فيديانا</strong> 1.3.3 و<strong>DBCast</strong> 3.7 و<strong>دانول</strong> 1.4.2. وللبريد استخدم <strong>DBMail</strong> 2.4.2 (بريد بلوحة المفاتيح). يمكنك أيضا تنزيل مشغل الموسيقى <strong>DBPlayer</strong> 1.1.0.",
     "about_p2": "هذه الصفحة متاحة بتسع لغات. استخدم قائمة اللغات في الأعلى. يُحفظ اختيارك على هذا الجهاز. إن لم تكن لغة الجهاز واحدةى التسع، تُفتح الصفحة بالإنجليزية لتختار لغة.",
     "danol_h2": "Danol",
     "danol_intro": "Danol للأشخاص الذين يستخدمون قارئ الشاشة، أو يفضلون اللعب بالصوت ولوحة المفاتيح. تُقرأ القوائم والحركات والنتائج. المؤثرات الصوتية تُعلّم اللحظات المهمة. لا يوجد مكان يحتاج إلى الفأرة. من أي لعبة، زر Esc يعيدك إلى قائمة الألعاب.",
@@ -2668,19 +2673,20 @@
           "شغّل المجلد مباشرة من قائمته المنبثقة في مستكشف الملفات.",
           "ابحث عن الموسيقى في YouTube واستمع إليها. للاستماع فقط ولا يحفظ شيئا في ملفات.",
           "إن شئت اطلب من الذكاء الاصطناعي اقتراح ألبومات. يحتاج ذلك إلى إعداد الذكاء الاصطناعي.",
+          "قاموس البحث: سجّل كلماتك بأي لغة للعثور على الألبومات والمقاطع، وصدّر القائمة أو استوردها كنص.",
           "تسع لغات: الكورية والإنجليزية والإسبانية والفرنسية والألمانية واليابانية والصينية والروسية والعربية.",
           "لويندوز 10 و11 بنظام 64 بت. لا حاجة إلى تثبيت .NET على حدة."
         ]
       ]
     ],
     "goto_dl_dbplayer": "الانتقال إلى تنزيل DBPlayer",
-    "dl_dbplayer_h3": "DBPlayer 1.0.3 لويندوز",
+    "dl_dbplayer_h3": "DBPlayer 1.1.0 لويندوز",
     "dl_dbplayer_lead": "نزّل ملف التثبيت أدناه. يثبَّت في مجلد حسابك فلا حاجة إلى صلاحيات المسؤول.",
-    "dl_dbplayer_btn": "تنزيل DBPlayer 1.0.3 — DBPlayer_Setup.exe، نحو 55 ميغابايت",
+    "dl_dbplayer_btn": "تنزيل DBPlayer 1.1.0 — DBPlayer_Setup.exe، نحو 55 ميغابايت",
     "dl_dbplayer_file_h3": "معلومات ملف DBPlayer",
     "dl_dbplayer_file_items": [
       "DBPlayer_Setup.exe — يتضمن البرنامج وكل المكونات اللازمة. لا شيء آخر للتثبيت.",
-      "الإصدار 1.0.3. ويندوز 10 أو أحدث، 64 بت.",
+      "الإصدار 1.1.0. ويندوز 10 أو أحدث، 64 بت.",
       "إصدار رسمي من The Dabom Project · dabom.org."
     ],
     "dl_dbplayer_need_h3": "ما تحتاجه لاستخدام DBPlayer",

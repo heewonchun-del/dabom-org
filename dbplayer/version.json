@@ -1,15 +1,15 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/heewonchun-del/dabom-org/releases/download/dbplayer-v1.0.3/DBPlayer_Setup_Patch.exe",
-  "sha256": "d8877de23ba916951a2d197ca9f309998882b18e545815d0de8ddd826d6d6aaf",
+  "version": "1.1.0",
+  "url": "https://github.com/heewonchun-del/dabom-org/releases/download/dbplayer-v1.1.0/DBPlayer_Setup_Patch.exe",
+  "sha256": "d0e1e2f7cc15c8d417844d12b87df95d0f3790a9ef9df639afc33b3f90f6231d",
   "notes": "",
-  "notes_ko": "ASIO 장치가 없는 컴퓨터에서 \"쓸 수 있는 출력 장치가 없습니다\"라며 재생되지 않던 문제를 고쳤습니다.",
-  "notes_en": "Fixed: nothing played on computers without an ASIO device (\"no output device\").",
-  "notes_es": "Corregido: no se reproducía nada en equipos sin dispositivo ASIO.",
-  "notes_fr": "Corrigé : rien n’était lu sur les ordinateurs sans périphérique ASIO.",
-  "notes_de": "Behoben: Auf Rechnern ohne ASIO-Gerät wurde nichts abgespielt.",
-  "notes_ja": "ASIO 機器のないパソコンで再生できない問題を直しました。",
-  "notes_zh": "修复了在没有 ASIO 设备的电脑上无法播放的问题。",
-  "notes_ru": "Исправлено: на компьютерах без устройства ASIO ничего не воспроизводилось.",
-  "notes_ar": "أصلحنا تعذر التشغيل في الحواسيب التي لا تحتوي على جهاز ASIO."
+  "notes_ko": "검색어 사전이 생겼고, 유튜브 Opus 재생, 곡의 총 길이와 남은 시간 안내, 읽기 편한 팝업 메뉴가 더해졌습니다.",
+  "notes_en": "New: a search dictionary, Opus audio for YouTube, total length and remaining time, easier popup menus.",
+  "notes_es": "Novedades: diccionario de búsqueda, audio Opus en YouTube, duración total y tiempo restante, menús contextuales más fáciles.",
+  "notes_fr": "Nouveautés : dictionnaire de recherche, son Opus pour YouTube, durée totale et temps restant, menus contextuels plus lisibles.",
+  "notes_de": "Neu: Suchwörterbuch, Opus-Ton für YouTube, Gesamtlänge und Restzeit, besser lesbare Kontextmenüs.",
+  "notes_ja": "検索辞書、YouTubeのOpus再生、曲の全体の長さと残り時間の案内、読みやすいポップアップメニューが加わりました。",
+  "notes_zh": "新增搜索词典、YouTube的Opus音频、总时长与剩余时间提示，弹出菜单更易读。",
+  "notes_ru": "Новое: словарь поиска, звук Opus для YouTube, общая длительность и оставшееся время, более удобные контекстные меню.",
+  "notes_ar": "الجديد: قاموس البحث، صوت Opus في YouTube، المدة الكلية والوقت المتبقي، وقوائم منبثقة أسهل قراءة."
 }
