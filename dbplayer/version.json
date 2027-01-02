@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "url": "https://github.com/heewonchun-del/dabom-org/releases/download/dbplayer-v1.0.1/DBPlayer_Setup_Patch.exe",
+  "sha256": "b60b87a659e9919a1811f9daefeb41ae033a34aa0295961ecb786a2cb82ba456",
+  "notes": "탐색기에서 음악 파일의 팝업 메뉴에도 DBPlayer로 재생(P)이 생깁니다. / Play with DBPlayer (P) is now also in the popup menu of music files."
+}
