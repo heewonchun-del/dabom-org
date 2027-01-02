@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/heewonchun-del/dabom-org/releases/download/dbplayer-v1.0.2/DBPlayer_Setup_Patch.exe",
-  "sha256": "0d2a9e4159d46b78b79c478650f426f1e40357ab6876a856a7d4102c15c726da",
+  "version": "1.0.3",
+  "url": "https://github.com/heewonchun-del/dabom-org/releases/download/dbplayer-v1.0.3/DBPlayer_Setup_Patch.exe",
+  "sha256": "d8877de23ba916951a2d197ca9f309998882b18e545815d0de8ddd826d6d6aaf",
   "notes": "",
-  "notes_ko": "업데이트 안내를 읽기 전용 창으로 보여 줍니다.\n음악 파일의 팝업 메뉴에도 DBPlayer로 재생(P)이 생깁니다.",
-  "notes_en": "The update notice appears in a read-only window.\nPlay with DBPlayer (P) is now in the popup menu of music files.",
-  "notes_es": "El aviso de actualización aparece en una ventana de solo lectura.\nReproducir con DBPlayer (P) está ahora en el menú emergente de los archivos de música.",
-  "notes_fr": "L’annonce de mise à jour s’affiche dans une fenêtre en lecture seule.\nLire avec DBPlayer (P) figure désormais dans le menu contextuel des fichiers de musique.",
-  "notes_de": "Der Update-Hinweis erscheint in einem schreibgeschützten Fenster.\nMit DBPlayer abspielen (P) steht jetzt auch im Kontextmenü von Musikdateien.",
-  "notes_ja": "更新のお知らせを読み取り専用の窓に表示します。\n音楽ファイルのポップアップメニューにも「DBPlayerで再生」（P）ができます。",
-  "notes_zh": "更新提示在只读窗口中显示。\n音乐文件的右键菜单中现在也有“用 DBPlayer 播放”（P）。",
-  "notes_ru": "Сообщение об обновлении показывается в окне только для чтения.\n«Воспроизвести в DBPlayer» (P) теперь есть в контекстном меню музыкальных файлов.",
-  "notes_ar": "يظهر إشعار التحديث في نافذة للقراءة فقط.\nأصبح «التشغيل بـ DBPlayer» (P) في قائمة سياق ملفات الموسيقى أيضا."
+  "notes_ko": "ASIO 장치가 없는 컴퓨터에서 \"쓸 수 있는 출력 장치가 없습니다\"라며 재생되지 않던 문제를 고쳤습니다.",
+  "notes_en": "Fixed: nothing played on computers without an ASIO device (\"no output device\").",
+  "notes_es": "Corregido: no se reproducía nada en equipos sin dispositivo ASIO.",
+  "notes_fr": "Corrigé : rien n’était lu sur les ordinateurs sans périphérique ASIO.",
+  "notes_de": "Behoben: Auf Rechnern ohne ASIO-Gerät wurde nichts abgespielt.",
+  "notes_ja": "ASIO 機器のないパソコンで再生できない問題を直しました。",
+  "notes_zh": "修复了在没有 ASIO 设备的电脑上无法播放的问题。",
+  "notes_ru": "Исправлено: на компьютерах без устройства ASIO ничего не воспроизводилось.",
+  "notes_ar": "أصلحنا تعذر التشغيل في الحواسيب التي لا تحتوي على جهاز ASIO."
 }
